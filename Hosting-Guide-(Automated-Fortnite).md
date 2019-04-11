@@ -1,21 +1,24 @@
-# **MixGuess with Automated Fortnite**
-
 <div align="center">
-# **MixGuess with Automated Fortnite**
+
+# MixGuess with Automated Fortnite
 </div>
 
-**Overview**
+## **Overview**
+
 MixGuess has logic to automate offers and round management when the streamer is playing Fortnite.
 
 The backend for this is driven by WatchFor, the tech behind HypeZone.
 
-**Help**
+## **Help**
+
 We’re happy to be there in chat when you’re trying this out.  We can help watch for problems, solve some problems remotely, and explain to chat if something is wonky.  Let Steve (stay@wahoo.com, @WahooBunny on Mixer) know if you need anything.
 
-**Setup**
+## **Setup**
+
 * Make sure your channel game is set to Fortnite
 
-**Startup**
+## **Startup**
+
 * Run start.bat
 * Authenticate with mixer.
 * The “Start” button should light up
@@ -24,11 +27,15 @@ We’re happy to be there in chat when you’re trying this out.  We can help wa
 
 You don’t need to do anything after that.  There’s a bunch of UI, but you should ignore it and it will run itself (including automatically starting up, and automatically starting new rounds).
 
-**Troubleshooting Fortnite Automation**
+## **Troubleshooting Fortnite Automation**
+
 * If your channel game is set to Fortnite when you start MixGuess, it should automatically engage the Fortnite automated system.
 * You can check to see if Watch For knows what’s happening:
-`* Open the settings menu and turn on the “Stats Bar” setting.  Close the settings menu.`
-`* Check to see if “Receiving W4 Data” is true in the Stats Bar at the bottom of the screen.`
+
+``* Open the settings menu and turn on the “Stats Bar” setting.  Close the settings menu.``
+
+``* Check to see if “Receiving W4 Data” is true in the Stats Bar at the bottom of the screen.``
+
 * If there’s still a problem, try making sure “Allow Watch For” is on in settings, and hit “Check Game on Channel”.
 * Note : Fortnite offers won’t show up until you’re on the bus!
 * Check with Steve (@WahooBunny) or Mike Blouin for help!
