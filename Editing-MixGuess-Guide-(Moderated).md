@@ -229,7 +229,7 @@ E.g. “Looks like everyone guessed I’ll win this match!”
 
 “Everyone is guessing no!  Nobody wants to go against the grain?”
 
-Leaderboard state:  “Dave is pulling ahead, guys… 1000 tickets and the next closest is 650!  Come on, Reginald, you can catch him!”
+Leaderboard state:  “Dave is pulling ahead, guys... 1000 tickets and the next closest is 650!  Come on, Reginald, you can catch him!”
 
 [What are some less obvious things we can call their attention too? This will partly depend on what we display.]
 
