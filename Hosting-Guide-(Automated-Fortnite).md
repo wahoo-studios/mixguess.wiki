@@ -1,5 +1,6 @@
 # **MixGuess with Automated Fortnite**
 
+<p style="text-align: center;">Centered text</p>
 
 **Overview**
 MixGuess has logic to automate offers and round management when the streamer is playing Fortnite.
