@@ -40,28 +40,32 @@ You don’t need to do anything after that.  There’s a bunch of UI, but you sh
 * Note : Fortnite offers won’t show up until you’re on the bus!
 * Check with Steve (@WahooBunny) or Mike Blouin for help!
 
-**Usage**
+## **Usage**
+
 There will be an initial delay before the first round auto-starts.  You can go ahead and play, and MixGuess will eventually figure out what’s going on and start offering things to guess on.
 
 Everything’s automated.  Even if something goes wrong, it *should* just start a new round.
 
 You should never have to restart the GC or end/start rounds manually.  New offers won’t start arriving until you’re on the bus.
 
-**Modes**
+## **Modes**
+
 We only reliably support Solo mode.
 
 Squad/Duos kinda works, but the Watch For system doesn’t reliably detect these modes, so weird stuff happens like rounds resolving late.
 
 Any other modes, like Playground mode and other new modes in Season 7, are not handled by Watch For and won’t work for the guessing game.
 
-**Notes on Offers**
+## **Notes on Offers**
+
 * Correct guesses are rewarded with simple multipliers, e.g. x2, x3, x4…  we pay out more for the bigger events like Victory Royale.
 * Multipliers change as offers get more “risky”, like a Top 5 offer compared to a Top 50 offer.
 
-**A Note about bad Mixplay disconnects:**
+## **A Note about bad Mixplay disconnects:**
+
 In the past, we’ve seen some surprise mixplay disconnects.  We try to handle those now - if the GC loses connection with Mixer, it should reconnect and keep going with the current round.  Players may have their UI reset to the initial welcome screen - when they click through to the game, they should still have their same star count and active guesses.  This handling is new - we’re still watching this issue.
 
-**For Best Results**
+## **For Best Results**
 
 * Don’t let any images/UI (like shoutouts, follow notifications, giveaway announcements, etc.) appear in the upper-right quadrant of the stream over (or near) the Fortnite scoreboard.  This will do bad things, like ending rounds early.
 
@@ -69,10 +73,10 @@ In the past, we’ve seen some surprise mixplay disconnects.  We try to handle t
 
 * A stream with a high resolution and good bitrate will work best.
 
-Good
+## Good
 
 
-Bad
+## Bad
 
 (low stream quality)
 
@@ -82,7 +86,8 @@ Bad
 
 (permanent UI in upper right)
 
-**Other Issues**
+## **Other Issues**
+
 Sometimes bad data arrives, and offers are resolved too early.  This should almost never happen now.
 
 Sometimes bad data ends a round too soon.  This should almost never happen now.
