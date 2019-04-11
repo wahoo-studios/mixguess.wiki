@@ -1,8 +1,7 @@
 # **MixGuess with Automated Fortnite**
 
 <div align="center">
-
-# This is gonna be centered!
+# **MixGuess with Automated Fortnite**
 </div>
 
 **Overview**
