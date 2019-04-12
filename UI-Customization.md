@@ -43,21 +43,30 @@ Each customization option is optional. In the case that they are missing from th
   * It is recommended to keep these a darker color to contrast against the light icons on the top-left buttons.`
   * **“buttonGradient2”** is usually slightly lighter than **“buttonGradient1”**`
   * **“buttonGradient1”** is on the left side and **“buttonGradient2”** is on the right side of the button.`
+
+![](https://i.imgur.com/em6gOV3.png) ![](https://i.imgur.com/v8qIuha.png) ![](https://i.imgur.com/TjaTsLd.png)
+
                      
 * **“menuOutline”** is the color that appears around menus and some menu items.
  * It is recommended to keep this a lighter color than the **“menuBackground”**.`
    
+![](https://i.imgur.com/wNUSdWq.png) ![](https://i.imgur.com/gjy7DpF.png) ![](https://i.imgur.com/5sLYhlP.png)
                     
 * **“menuBackground”** is the color that appears behind menus and some menu items.
   * It is recommended to keep this a darker color than most all other elements.`
 
+![](https://i.imgur.com/iJ5KEQr.png) ![]([https://i.imgur.com/CCMFZ83.png) ![](https://i.imgur.com/jGlkRiB.png)
                      
 * **“text”** is the standard color for text in this game.
   * It is recommended to keep this a light color.`
   * This will not affect color formatted text (using ^|τ etc.).`
 
+![](https://i.imgur.com/qMJUNsp.png) ![](https://i.imgur.com/gvWM1BB.png) ![](https://i.imgur.com/aQUmyqf.png)
+
 * **“currency”** is the color that will be used for all text when referring to the currency as well as the player’s currency count.
   * It is recommended to keep this a bright, saturated color.`
+
+![](https://i.imgur.com/ln2YrPS.png) ![](https://i.imgur.com/rBUYnFx.png) ![](https://i.imgur.com/99kmmc2.png)
                            
 
 ## **Examples**
