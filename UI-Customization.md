@@ -120,9 +120,10 @@ If the app cannot open or read the file due to corruption or lack of access, you
 Could not apply a custom theme._
 There was an error opening the file: C:...custom/themes.json._
 
-|  Could not apply a custom theme._       |
+|    Could not apply a custom theme._       |
 | :------------- |
-|  There was an error opening the file: C:...custom/themes.json._       |
+
+|    There was an error opening the file: C:...custom/themes.json._       |
 | :------------- |
 
 ## **JSON Error**
