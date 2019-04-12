@@ -91,6 +91,7 @@ In the past, we’ve seen some surprise mixplay disconnects.  We try to handle t
 **(follow notification, shoutout obscuring HUD)**
 
 ![](https://i.imgur.com/YXbDtHZ.png)
+
 **(permanent UI in upper right)**
 
 ## **Other Issues**
