@@ -117,14 +117,11 @@ Each customization option is optional. In the case that they are missing from th
 
 If the app cannot open or read the file due to corruption or lack of access, you will see a message on the screen and the following message in the debug console of the game client:
 
-Could not apply a custom theme._
-There was an error opening the file: C:...custom/themes.json._
+  |    Could not apply a custom theme._       |
+  | :------------- |
 
-|    Could not apply a custom theme._       |
-| :------------- |
-
-|    There was an error opening the file: C:...custom/themes.json._       |
-| :------------- |
+  |    There was an error opening the file: C:...custom/themes.json._       |
+  | :------------- |
 
 ## **JSON Error**
 
@@ -136,3 +133,12 @@ This file must be a properly formatted JSON file in order to work. If there is a
    Could not apply a custom theme._
    There was an error importing the file: C:...custom/themes.json._
    Please ensure that the file is valid JSON._
+
+  |   Could not apply a custom theme._      |
+  | :------------- |
+
+  |   There was an error importing the file: C:...custom/themes.json._      |
+  | :------------- |
+
+  |   Please ensure that the file is valid JSON._      |
+  | :------------- |
