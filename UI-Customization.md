@@ -143,12 +143,10 @@ If the app cannot open or read the file due to corruption or lack of access, you
 
 This file must be a properly formatted JSON file in order to work. If there is an error in the file, a similar message to the following will appear on the screen:
 
+![](https://i.imgur.com/4dOTE10.png)
 
 **There will also be a message in the debug console of the game client:**
 
-   Could not apply a custom theme._
-   There was an error importing the file: C:...custom/themes.json._
-   Please ensure that the file is valid JSON._
 
   |   Could not apply a custom theme._      |
   | :------------- |
