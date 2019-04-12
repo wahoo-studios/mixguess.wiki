@@ -74,7 +74,8 @@ In the past, we’ve seen some surprise mixplay disconnects.  We try to handle t
 * A stream with a high resolution and good bitrate will work best.
 
 ## Good
-<blockquote class="imgur-embed-pub" lang="en" data-id="9uca5mM"><a href="//imgur.com/9uca5mM">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
+![](https://i.imgur.com/9uca5mM.png) ![](https://i.imgur.com/j4mxbWT.png)
 
 
 
