@@ -7,3 +7,11 @@ You can easily create your own customized spark buttons in MixGuess.
 * Spark buttons can **effect and improve the MixGuess game**
 
 ## **Editing Spark Buttons**
+
+Start by pressing the settings button 
+![](https://i.imgur.com/n3ySbZx.png)  
+
+and then select the **"Customize Spark Buttons"** button.
+![](https://i.imgur.com/aFV9vn2.png)
+
+Press the 
