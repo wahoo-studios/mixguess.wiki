@@ -95,7 +95,6 @@ Each customization option is optional. In the case that they are missing from th
 **A theme using all customization options:**
 ```Javascript
 {
-if (){};
 	"default": {
 		"credits": {
 			"image": "lava.png",
