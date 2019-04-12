@@ -8,10 +8,29 @@ You can easily create your own customized spark buttons in MixGuess.
 
 ## **Editing Spark Buttons**
 
-Start by pressing the settings button 
+Start by pressing the settings button <br>
 ![](https://i.imgur.com/n3ySbZx.png)  
 
-and then select the **"Customize Spark Buttons"** button.
+and then press the **"Customize Spark Buttons"** button. <br>
 ![](https://i.imgur.com/aFV9vn2.png)
 
-Press the 
+Note: You can press and **test** each button. You can see the effect but sparks are not actually donated.
+
+
+
+## **Edit, Add, Delete, and Hide**
+
+Press the **"edit"** button to make changes. <br>
+![](https://i.imgur.com/DEgoboX.png)
+
+You can toggle the button on and off <br>
+![](https://i.imgur.com/WrzJJ39.png)
+
+You can turn the star effect that appears when the viewer presses the button on and off<br>
+![](https://i.imgur.com/XO9SX5N.png)
+
+This effect will be turned on and off<br>
+![](https://i.imgur.com/BiTz7YG.png)
+
+The icon that appears on the button can be changed. Paste any uniicode character in the text box. <br>
+![](https://i.imgur.com/fuQRDWD.png)
