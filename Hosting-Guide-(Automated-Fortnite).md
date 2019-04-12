@@ -11,18 +11,18 @@ The backend for this is driven by WatchFor, the tech behind HypeZone.
 
 ## **Help**
 
-We’re happy to be there in chat when you’re trying this out.  We can help watch for problems, solve some problems remotely, and explain to chat if something is wonky.  Let Steve (stay@wahoo.com, @WahooBunny on Mixer) know if you need anything.
+We’re happy to be there in chat when you’re trying this out.  We can help watch for problems, solve some problems remotely, and explain to chat if something is wonky.  Let Steve (stay@wahoo.com, [@WahooBunny](https://mixer.com/wahoobunny) on Mixer) know if you need anything.
 
 ## **Setup**
 
-* Make sure your channel game is set to Fortnite
+* Make sure your channel game is set to Fortnite.
 
 ## **Startup**
 
 * Run start.bat
 * Authenticate with mixer.
 * The “Start” button should light up
-* Below the Start button should be text saying what channel the automated system will be watching.  If this is not showing your channel name, let us know.
+  * Below the Start button should be text saying what channel the automated system will be watching.  If this is not showing your channel name, let us know.
 * Press Start.
 
 You don’t need to do anything after that.  There’s a bunch of UI, but you should ignore it and it will run itself (including automatically starting up, and automatically starting new rounds).
@@ -32,13 +32,13 @@ You don’t need to do anything after that.  There’s a bunch of UI, but you sh
 * If your channel game is set to Fortnite when you start MixGuess, it should automatically engage the Fortnite automated system.
 * You can check to see if Watch For knows what’s happening:
 
-``* Open the settings menu and turn on the “Stats Bar” setting.  Close the settings menu.``
+  * Open the settings menu and turn on the “Stats Bar” setting.  Close the settings menu.``
 
-``* Check to see if “Receiving W4 Data” is true in the Stats Bar at the bottom of the screen.``
+  * Check to see if “Receiving W4 Data” is true in the Stats Bar at the bottom of the screen.``
 
 * If there’s still a problem, try making sure “Allow Watch For” is on in settings, and hit “Check Game on Channel”.
 * Note : Fortnite offers won’t show up until you’re on the bus!
-* Check with Steve (@WahooBunny) or Mike Blouin for help!
+* Check with Steve ([@WahooBunny](https://mixer.com/wahoobunny)) or Mike Blouin for help!
 
 ## **Usage**
 
@@ -50,7 +50,7 @@ You should never have to restart the GC or end/start rounds manually.  New offer
 
 ## **Modes**
 
-We only reliably support Solo mode.
+We only reliably support **Solo** mode.
 
 Squad/Duos kinda works, but the Watch For system doesn’t reliably detect these modes, so weird stuff happens like rounds resolving late.
 
@@ -74,9 +74,15 @@ In the past, we’ve seen some surprise mixplay disconnects.  We try to handle t
 * A stream with a high resolution and good bitrate will work best.
 
 ## Good
+<blockquote class="imgur-embed-pub" lang="en" data-id="9uca5mM"><a href="//imgur.com/9uca5mM">View post on imgur.com</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
 
 
 ## Bad
+
+<blockquote class="imgur-embed-pub" lang="en" data-id="9uca5mM"><a href="//imgur.com/9uca5mM"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
+![](<blockquote class="imgur-embed-pub" lang="en" data-id="9uca5mM"><a href="//imgur.com/9uca5mM"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
 
 (low stream quality)
 
@@ -88,7 +94,7 @@ In the past, we’ve seen some surprise mixplay disconnects.  We try to handle t
 
 ## **Other Issues**
 
-Sometimes bad data arrives, and offers are resolved too early.  This should almost never happen now.
+Sometimes bad data arrives, and offers are **resolved too early**.  This should almost never happen now.
 
 Sometimes bad data ends a round too soon.  This should almost never happen now.
 
