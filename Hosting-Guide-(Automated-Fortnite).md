@@ -97,7 +97,7 @@ In the past, we’ve seen some surprise mixplay disconnects.  We try to handle t
 
 Sometimes bad data arrives, and offers are **resolved too early**.  This should almost never happen now.
 
-Sometimes bad data ends a round too soon.  This should almost never happen now.
+Sometimes bad data **ends a round** too soon.  This should almost never happen now.
 
 Please don’t manually manage offers or start/end rounds unless necessary, since it can confuse the automated system.
 
