@@ -73,25 +73,25 @@ In the past, we’ve seen some surprise mixplay disconnects.  We try to handle t
 
 * A stream with a high resolution and good bitrate will work best.
 
-## Good
+## **Good**
 
 ![](https://i.imgur.com/9uca5mM.png) ![](https://i.imgur.com/j4mxbWT.png)
 
 
 
-## Bad
-
-<blockquote class="imgur-embed-pub" lang="en" data-id="9uca5mM"><a href="//imgur.com/9uca5mM"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
-
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="9uca5mM"><a href="//imgur.com/9uca5mM"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
-
-(low stream quality)
+## **Bad**
 
 
-(follow notification, shoutout obscuring HUD)
+ ![](https://i.imgur.com/xTGiCb2.png)![](https://i.imgur.com/zkYegRV.png) ![](https://i.imgur.com/uMNof4E.png)
+
+**(low stream quality)**
+
+![](https://i.imgur.com/HvJelYs.png) ![](https://i.imgur.com/x7xdKZu.png)
+
+**(follow notification, shoutout obscuring HUD)**
 
 
-(permanent UI in upper right)
+**(permanent UI in upper right)**
 
 ## **Other Issues**
 
