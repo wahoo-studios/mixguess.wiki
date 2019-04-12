@@ -82,17 +82,17 @@ In the past, we’ve seen some surprise mixplay disconnects.  We try to handle t
 ## **Bad**
 
 
- ![](https://i.imgur.com/xTGiCb2.png)![](https://i.imgur.com/zkYegRV.png) ![](https://i.imgur.com/uMNof4E.png)
-
+ ![](https://i.imgur.com/xTGiCb2.png)![](https://i.imgur.com/zkYegRV.png) ![](https://i.imgur.com/uMNof4E.png) <br>
 **(low stream quality)**
 
-![](https://i.imgur.com/HvJelYs.png) ![](https://i.imgur.com/x7xdKZu.png)
 
+![](https://i.imgur.com/HvJelYs.png) ![](https://i.imgur.com/x7xdKZu.png) <br>
 **(follow notification, shoutout obscuring HUD)**
 
-![](https://i.imgur.com/YXbDtHZ.png)
 
+![](https://i.imgur.com/YXbDtHZ.png) <br>
 **(permanent UI in upper right)**
+
 
 ## **Other Issues**
 
