@@ -1,8 +1,8 @@
-**Instructions on how to use Mixer's new guessing Game**
+## **Instructions on how to use Mixer's guessing Game**
 
-How to Play:
+**How to Play:**
 
-Make guesses of offers appearing to the left by moving your mouse over them and selecting Yes or No.
+Make guesses from the offers appearing to the left by moving your mouse over them and selecting Yes or No.
 
 You'll win Stars for correct guesses, but any Stars used on an incorrect guess are lost.
 
