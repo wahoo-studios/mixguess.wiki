@@ -66,18 +66,34 @@ If you change the button type from "standard" to "space" a blank space will appe
 In order to limit the viewers from rapidly pressing the same button over and over a cool down period takes effect before the user can press the button a second time. This is where you can adjust these settings. <br>
 ![](https://i.imgur.com/qssYgQq.png)
 
-**Cooldown With Group**
+**Cooldown With Group**<br>
 If this button is "on". The cooldown period applies to all viewers. If one viewer presses the button no one can press it again during the cooldown period. If it is off, the cooldown only applies to the individual viewer. These two values can be adjusted independently below.<br>
 ![](https://i.imgur.com/qssYgQq.png)
 
-**Button Cooldwon Value**
+**Button Cooldwon Value**<br>
 ![](https://i.imgur.com/GTKfDVE.png)
 
-**Individual User Cooldown Value**
+**Individual User Cooldown Value**<br>
 ![](https://i.imgur.com/CibWzW3.png)
 
-## **Button Commands**
-You can use this button to execute other commands.
+## **Button Commands**<br>
+You can use this button to execute other commands.<br>
+![](https://i.imgur.com/ncfXXhL.png)
+
+**Whisper Command** <br>
+![](https://i.imgur.com/De5glx2.png)
+
+**Target Chat Bot** <br>
+![](https://i.imgur.com/r0PMlSN.png)
+
+**Press Count** <br>
+![](https://i.imgur.com/CAWlr9r.png)
+
+**Button Command Delay** <br>
+![](https://i.imgur.com/r0PMlSN.png)
+
+**Button Command String** <br>
+![](https://i.imgur.com/c6DUAJ5.png)
 
 
 
