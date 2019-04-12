@@ -12,6 +12,8 @@ The “themes.json” file contains a list of customizable options that can be u
 
 Each customization option is optional. In the case that they are missing from the file or blank (e.g. “”) the app default will be used instead. See a list of examples that can be copied and pasted in the “Examples” section below.
 
+![](https://i.imgur.com/kJ9Iyyb.png)
+
 **“default”** is required to be the top element of the file.
 
 **“credits”** defines how the game’s currency will be displayed.
