@@ -58,7 +58,7 @@ Each customization option is optional. In the case that they are missing from th
 ## **Examples**
 
 **A theme with some blank options:**
-
+```Javascript
 {
 	"default": {
 		"credits": {
@@ -76,10 +76,10 @@ Each customization option is optional. In the case that they are missing from th
 		}
 	}
 }
-
+```
 
 **A theme with some missing options:**
-
+```Javascript
 {
 	"default": {
 		"credits": {
@@ -90,10 +90,12 @@ Each customization option is optional. In the case that they are missing from th
 		}
 	}
 }
+```
 
 **A theme using all customization options:**
-
+```Javascript
 {
+if (){};
 	"default": {
 		"credits": {
 			"image": "lava.png",
@@ -110,27 +112,7 @@ Each customization option is optional. In the case that they are missing from th
 		}
 	}
 }
-
-
-{
-	<pre>"default": {<br></pre>
-		"credits": {<br>
-			"image": "lava.png",<br>
-			"text": "Lava Drops",<br>
-			"sound": "sizzle.mp3"<br>
-		},<br>
-		"colors": {<br>
-			"buttonGradient1": "#c30405",<br>
-			"buttonGradient2": "#dc6465",<br>
-			"menuOutline": "#c30405",<br>
-			"menuBackground": "#1e2837",<br>
-			"text": "#ffffff",<br>
-			"currency": "#c30405"<br>
-		}<br>
-	}<br>
-}<br>
-
-
+```
 
 ## **Troubleshooting UI Customization**
 
