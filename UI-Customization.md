@@ -24,11 +24,14 @@ Each customization option is optional. In the case that they are missing from th
   * The target size is 40x40.``
   * This file must be located in the “custom” folder (the same as the themes file).``
 
+![](https://i.imgur.com/G5l7ptk.png) ![](https://i.imgur.com/eW7uvFO.png) ![](https://i.imgur.com/QkjqQij.png)
 
                        
 * **“text”** is the name that will appear to the players in place of “Stars” when displayed in text form. This should be plural for consistency.
 
-
+![](https://i.imgur.com/KGnajeK.png)
+![](https://i.imgur.com/pLMnMqr.png)
+![](https://i.imgur.com/fAvfZT0.png)
 
 * **“sound”** is the sound that will play when currency is given to the player as well as when the player places a guess.`
   * Try to keep this file small to conserve storage space and bandwidth.`
