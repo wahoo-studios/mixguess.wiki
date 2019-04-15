@@ -7,23 +7,23 @@ You can turn the moderator interface on and off. When it is on, you will have ac
 
 You can turn on and off various pieces of the UI.
 
-     ### **Action Log**
+###      **Action Log**
 
-     **Give Stars UI**
-     **Round controls**
-     **Stats**
-     **Starts Source**
+* Give Stars UI
+* Round controls
+* Stats
+* Starts Source
 
-## **Participant UI**
+### **Participant UI**
 
-## **Chat Bot Settings**
+### **Chat Bot Settings**
 
-## **Feedback**
+### **Feedback**
 
-## **Audio**
+### **Audio**
 
-## **Customize UI**
+### **Customize UI**
 
-## **Keywords**
+### **Keywords**
 
-## **Customize Spark Buttons**
+### **Customize Spark Buttons**
