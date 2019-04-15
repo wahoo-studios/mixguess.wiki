@@ -26,8 +26,7 @@ You can turn the UI temporarily off and on for all viewers. However, this does n
 <br>
 
 ### **[Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)**<br>
-You can control what the MixGuess chat bot says in chat.
-(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings) above for detailed information.) 
+You can control what the MixGuess chat bot says in chat. <br>
 ![](https://i.imgur.com/N7Nx8KX.png)<br>
 (Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings) above for detailed information.) 
 <br>
@@ -68,7 +67,7 @@ _(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) 
 ### **[Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)**
 
 Completely customize all of the MixGuess spark buttons. <br>
-![](https://i.imgur.com/aFV9vn2.png)
+![](https://i.imgur.com/aFV9vn2.png) <br>
 _(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) of above for detailed information.)_
 <br>
 <br>
