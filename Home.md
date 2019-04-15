@@ -27,6 +27,7 @@ This wiki provides detailed information on the many features and capabilities of
 * Participant UI
 * [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Key-Words)
 * [Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)
+     * [Channel Currency](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support)
 * [Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)
 * Feedback
 
