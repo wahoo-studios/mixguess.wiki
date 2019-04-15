@@ -22,6 +22,7 @@ You can turn on and off various pieces of the UI. This button will take you to a
 You can turn the UI temporarily off and on for all viewers. However, this does not stop any timers or bets that are currently active. It simply hides the UI from the viewers so they can't see it or interact.
 
 ### **Chat Bot Settings**
+![](https://i.imgur.com/N7Nx8KX.png)
 
 ### **Feedback**
 
@@ -34,7 +35,8 @@ The _Audio_ button is available for both moderators and individual viewers. This
 ### **Customize UI**
 
 The _Customize UI_ option is available for both moderators and individual viewers. You can move many UI elements around into the spot you like. This can help avoid covering important information in the stream when the UI is on.
-_(Click ont he link above for detailed information)_
+_(Click ont he link above for detailed information)_ <br>
+![](https://i.imgur.com/919Cuxj.png)
 
 ### **[Keyword](https://github.com/wahoo-studios/mixguess/wiki/Key-Words)**
 
@@ -47,3 +49,4 @@ _(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) 
 
 You can completely customize all of the MixGuess spark buttons
 _(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) of above for detailed inormation.)_
+
