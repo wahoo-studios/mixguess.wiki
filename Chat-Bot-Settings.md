@@ -13,8 +13,9 @@
 <br>
 <br>
 
-## **Channel Currency Support** <br>
-![](https://i.imgur.com/eVjGsFA.png)
+## **[Channel Currency Support](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support)** <br>
+![](https://i.imgur.com/eVjGsFA.png)<br>
+(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support) above for detailed information.)<br>
 <br>
 <br>
 
