@@ -2,6 +2,15 @@
   <img src="https://i.imgur.com/VpUdz3m.jpg">
 </p>
 
-MixGuess is a Guessing game that can be played by the stream viewers while a streamer plays any game or with any streaming content.
+<p align="center">
+MixGuess is in BETA. Be patient!
+</p>
+<br>
 
-By default, Fortnight is automated and offers are automatically made, results are calculated and stars are awarded without any work format he streamer or stream moderators. However, moderators can take over and make their own offers.
+**MixGuess** is a guessing game played stream viewers while a streamer plays **any game or streams any content**.
+
+By default, **Fortnight is automated** and offers are automatically made, results are calculated and stars are awarded without any work format he streamer or stream moderators. However, **moderators** can take over and make their own offers with fortnight or.
+
+This wiki is here to provide detailed information on the many features and capabilities of MixGuess.
+
+
