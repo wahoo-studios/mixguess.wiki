@@ -1,4 +1,6 @@
-![](https://i.imgur.com/3CV21kI.jpg)
+<p align="center">
+  <img src="https://i.imgur.com/VpUdz3m.jpg">
+</p>
 
 MixGuess is a Guessing game that can be played by the stream viewers while a streamer plays any game or with any streaming content.
 
