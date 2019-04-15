@@ -22,7 +22,7 @@ You can turn the UI temporarily off and on for all viewers. However, this does n
 
 ### **[Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)**<br>
 You can control what the MixGuess chat bot says in chat.
-(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings) above for detailed information.)
+(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings) above for detailed information.) <br>
 ![](https://i.imgur.com/N7Nx8KX.png)
 
 
@@ -34,7 +34,8 @@ Send an email to the MixGuess developers. We welcome any helpful information. <b
 
 ### **Audio**
 
-The _Audio_ button is available for both moderators and individual viewers. This will turn sound effects for MixGuess on and off for you (not for all viewers).
+The _Audio_ button is available for both moderators and individual viewers. This will turn sound effects for MixGuess on and off for you (not for all viewers). <br>
+![](https://i.imgur.com/quLfddq.png)
 
 
 ### **Customize UI**
