@@ -36,4 +36,5 @@ The Audio option is avialable for both moderators and individual viewers. This w
 
 ### **[Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)**
 
-You can completly customize all of the MixGuess spark buttons
+You can completely customize all of the MixGuess spark buttons
+_(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) of above for detailed inormation.)_
