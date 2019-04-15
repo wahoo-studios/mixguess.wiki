@@ -3,12 +3,14 @@ When you click on the settings button you open the moderator settings menu.<br>
 
 ## **Mod View**
 
-You can turn the moderator interface on and off. When it is on, you will have access to the moderator features. When it is off, you will see what all the viewers see. However, you will still see the option to turn on the moderator view that will never bee seen by viewers.
+You can turn the moderator interface on and off. When it is on, you will have access to the moderator features. When it is off, you will see what all the viewers see. However, you will still see the option to turn on the moderator view that will never bee seen by viewers. <br>
+![](https://i.imgur.com/qsYylLp.png)
 
 
 ## **How/Hide UI**
 
-You can turn on and off various pieces of the UI. This button will take you to a view where you can drag UI elements into position. 
+You can turn on and off various pieces of the UI. This button will take you to a view where you can drag UI elements into position. <br>
+![](https://i.imgur.com/xduFi96.png)
 
 ###      **Action Log**
 
@@ -26,7 +28,8 @@ You can turn the UI temporarily off and on for all viewers. However, this does n
 
 ### **Feedback**
 
-Send an email to the MixGuess developers. We welcome any helpful information. 
+Send an email to the MixGuess developers. We welcome any helpful information. <br>
+![](https://i.imgur.com/SgOlSCi.png)
 
 ### **Audio**
 
@@ -43,7 +46,8 @@ _(Click ont he link above for detailed information)_ <br>
 When creating offers you can use keywords. These keywords are automatically replaced with the word you pick.
 When you load preset offers they may include keywords that will be replaced with customized words for your stream.
 Example: When the key word "streamer" is used ionhe offer it is replaced by the streamer's name.
-_(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) above for detailed information)_
+_(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) above for detailed information)_ <br>
+![](https://i.imgur.com/LYgmMqi.png)
 
 ### **[Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)**
 
