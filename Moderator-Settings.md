@@ -20,9 +20,9 @@ You can turn on and off various pieces of the UI. This button will take you to a
 You can turn the UI temporarily off and on for all viewers. However, this does not stop any timers or bets that are currently active. It simply hides the UI from the viewers so they can't see it or interact. <br>
 ![](https://i.imgur.com/eCKINFF.png)
 
-### **Chat Bot Settings**<br>
+### **[Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)**<br>
 You can control what the MixGuess chat bot says in chat.
-(Click on the link above for detailed information.)
+(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings) above for detailed information.)
 ![](https://i.imgur.com/N7Nx8KX.png)
 
 
