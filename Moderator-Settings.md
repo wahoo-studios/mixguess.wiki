@@ -1,6 +1,7 @@
 When you click on the settings button you open the moderator settings menu.<br>
 ![](https://i.imgur.com/n3ySbZx.png)
 
+
 ## **Mod View**
 
 You can turn the moderator interface on and off. When it is on, you will have access to the moderator features. When it is off, you will see what all the viewers see. However, you will still see the option to turn on the moderator view that will never bee seen by viewers. <br>
@@ -13,27 +14,35 @@ You can turn on and off various pieces of the UI. This button will take you to a
 ![](https://i.imgur.com/xduFi96.png) <br>
 (Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) above for detailed information.)
 
+
 ### **Participant UI**
 
-You can turn the UI temporarily off and on for all viewers. However, this does not stop any timers or bets that are currently active. It simply hides the UI from the viewers so they can't see it or interact.
+You can turn the UI temporarily off and on for all viewers. However, this does not stop any timers or bets that are currently active. It simply hides the UI from the viewers so they can't see it or interact. <br>
+![](https://i.imgur.com/eCKINFF.png)
 
-### **Chat Bot Settings**
+### **Chat Bot Settings**<br>
+You can control what the MixGuess chat bot says in chat.
+(Click on the link above for detailed information.)
 ![](https://i.imgur.com/N7Nx8KX.png)
+
 
 ### **Feedback**
 
 Send an email to the MixGuess developers. We welcome any helpful information. <br>
 ![](https://i.imgur.com/SgOlSCi.png)
 
+
 ### **Audio**
 
 The _Audio_ button is available for both moderators and individual viewers. This will turn sound effects for MixGuess on and off for you (not for all viewers).
+
 
 ### **Customize UI**
 
 The _Customize UI_ option is available for both moderators and individual viewers. You can move many UI elements around into the spot you like. This can help avoid covering important information in the stream when the UI is on.
 _(Click ont he link above for detailed information)_ <br>
 ![](https://i.imgur.com/919Cuxj.png)
+
 
 ### **[Keyword](https://github.com/wahoo-studios/mixguess/wiki/Key-Words)**
 
@@ -42,6 +51,7 @@ When you load preset offers they may include keywords that will be replaced with
 Example: When the key word "streamer" is used ionhe offer it is replaced by the streamer's name.
 _(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) above for detailed information)_ <br>
 ![](https://i.imgur.com/LYgmMqi.png)
+
 
 ### **[Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)**
 
