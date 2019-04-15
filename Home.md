@@ -31,6 +31,10 @@ This wiki provides detailed information on the many features and capabilities of
 * Feedback
 
 **[UI Customization](https://github.com/wahoo-studios/mixguess/wiki/UI-Customization)** <br>
+* UI Color
+* UI Sounds
+* Currency
+
 
 
 
