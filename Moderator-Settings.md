@@ -1,13 +1,14 @@
-When you click on the settings button you open the moderator setting menu.
+When you click on the settings button you open the moderator settings menu.<br>
+![](https://i.imgur.com/n3ySbZx.png)
 
 ## **Mod View**
 
-You can turn the moderator interface on and off. When it is on, you will have access to the moderator features. When it is off, you will see what all the viewers see.
+You can turn the moderator interface on and off. When it is on, you will have access to the moderator features. When it is off, you will see what all the viewers see. However, you will still see the option to turn on the moderator view that will never bee seen by viewers.
 
 
 ## **How/Hide UI**
 
-You can turn on and off various pieces of the UI.
+You can turn on and off various pieces of the UI. This button will take you to a view where you can drag UI elements into position. 
 
 ###      **Action Log**
 
@@ -33,8 +34,14 @@ The _Audio_ button is available for both moderators and individual viewers. This
 ### **Customize UI**
 
 The _Customize UI_ option is available for both moderators and individual viewers. You can move many UI elements around into the spot you like. This can help avoid covering important information in the stream when the UI is on.
+_(Click ont he link above for detailed information)_
 
 ### **Keywords**
+
+When creating offers you can use a keyword. The keyword is automatically replaced with the word you pick.
+When you load preset offers they may include keywords that will be replaced with customized words for your stream.
+Example: When the key word "streamer" is used in the offer it is replaced by the streamer's name.
+_(Click ont he link above for detailed information)_
 
 ### **[Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)**
 
