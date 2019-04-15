@@ -24,13 +24,15 @@ You can turn the UI temporarily off and on for all viewers. However, this does n
 
 ### **Feedback**
 
-You can send an email to the MixGuess developers. Please send any helpful information. 
+Send an email to the MixGuess developers. We welcome any helpful information. 
 
 ### **Audio**
 
-The Audio option is avialable for both moderators and individual viewers. This will turn sound effects for MixGuess on and off for you (not for all viewers).
+The _Audio_ button is available for both moderators and individual viewers. This will turn sound effects for MixGuess on and off for you (not for all viewers).
 
 ### **Customize UI**
+
+The _Customize UI_ option is available for both moderators and individual viewers. You can move many UI elements around into the spot you like. This can help avoid covering important information in the stream when the UI is on.
 
 ### **Keywords**
 
