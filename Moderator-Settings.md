@@ -27,8 +27,9 @@ You can turn the UI temporarily off and on for all viewers. However, this does n
 
 ### **[Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)**<br>
 You can control what the MixGuess chat bot says in chat.
-(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings) above for detailed information.) <br>
-![](https://i.imgur.com/N7Nx8KX.png)
+(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings) above for detailed information.) 
+![](https://i.imgur.com/N7Nx8KX.png)<br>
+(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings) above for detailed information.) 
 <br>
 <br>
 
@@ -48,9 +49,9 @@ The _Audio_ button is available for both moderators and individual viewers. This
 
 ### **[Customize UI](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI)**
 
-The _Customize UI_ option is available for both moderators and individual viewers. You can move many UI elements around into the spot you like. This can help avoid covering important information in the stream when the UI is on.
-_(Click ont he [link](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI) above for detailed information)_ <br>
-![](https://i.imgur.com/919Cuxj.png)
+The _Customize UI_ option is available for both moderators and individual viewers. You can move many UI elements around into the spot you like. This can help avoid covering important information in the stream when the UI is on. <br>
+![](https://i.imgur.com/919Cuxj.png) <br>
+_(Click ont he [link](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI) above for detailed information)_ 
 <br>
 <br>
 
@@ -58,15 +59,16 @@ _(Click ont he [link](https://github.com/wahoo-studios/mixguess/wiki/Customize-U
 
 When creating offers you can use keywords. These keywords are automatically replaced with the word you pick.
 When you load preset offers they may include keywords that will be replaced with customized words for your stream.
-Example: When the key word "streamer" is used in the offer it is replaced by the streamer's name.
-_(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) above for detailed information)_ <br>
-![](https://i.imgur.com/LYgmMqi.png)
+Example: When the key word "streamer" is used in the offer it is replaced by the streamer's name. <br>
+![](https://i.imgur.com/LYgmMqi.png)<br>
+_(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) above for detailed information)_ 
 <br>
 <br>
 
 ### **[Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)**
 
-You can completely customize all of the MixGuess spark buttons
+Completely customize all of the MixGuess spark buttons. <br>
+![](https://i.imgur.com/aFV9vn2.png)
 _(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) of above for detailed information.)_
 <br>
 <br>
