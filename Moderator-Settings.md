@@ -7,10 +7,11 @@ You can turn the moderator interface on and off. When it is on, you will have ac
 ![](https://i.imgur.com/qsYylLp.png)
 
 
-## **How/Hide UI**
+## **[Show/Hide UI](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI)**
 
 You can turn on and off various pieces of the UI. This button will take you to a view where you can drag UI elements into position. <br>
-![](https://i.imgur.com/xduFi96.png)
+![](https://i.imgur.com/xduFi96.png) <br>
+(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) above for detailed information.)
 
 ###      **Action Log**
 
