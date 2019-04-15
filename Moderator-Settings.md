@@ -13,13 +13,6 @@ You can turn on and off various pieces of the UI. This button will take you to a
 ![](https://i.imgur.com/xduFi96.png) <br>
 (Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) above for detailed information.)
 
-###      **Action Log**
-
-* Give Stars UI
-* Round controls
-* Stats
-* Starts Source
-
 ### **Participant UI**
 
 You can turn the UI temporarily off and on for all viewers. However, this does not stop any timers or bets that are currently active. It simply hides the UI from the viewers so they can't see it or interact.
