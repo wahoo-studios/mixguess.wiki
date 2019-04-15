@@ -38,10 +38,10 @@ The _Audio_ button is available for both moderators and individual viewers. This
 ![](https://i.imgur.com/quLfddq.png)
 
 
-### **Customize UI**
+### **[Customize UI](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI)**
 
 The _Customize UI_ option is available for both moderators and individual viewers. You can move many UI elements around into the spot you like. This can help avoid covering important information in the stream when the UI is on.
-_(Click ont he link above for detailed information)_ <br>
+_(Click ont he [link](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI) above for detailed information)_ <br>
 ![](https://i.imgur.com/919Cuxj.png)
 
 
@@ -49,7 +49,7 @@ _(Click ont he link above for detailed information)_ <br>
 
 When creating offers you can use keywords. These keywords are automatically replaced with the word you pick.
 When you load preset offers they may include keywords that will be replaced with customized words for your stream.
-Example: When the key word "streamer" is used ionhe offer it is replaced by the streamer's name.
+Example: When the key word "streamer" is used in the offer it is replaced by the streamer's name.
 _(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) above for detailed information)_ <br>
 ![](https://i.imgur.com/LYgmMqi.png)
 
@@ -57,5 +57,5 @@ _(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) 
 ### **[Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)**
 
 You can completely customize all of the MixGuess spark buttons
-_(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) of above for detailed inormation.)_
+_(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) of above for detailed information.)_
 
