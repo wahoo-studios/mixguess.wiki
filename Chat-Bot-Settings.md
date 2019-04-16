@@ -28,6 +28,8 @@ Trun on _New Offer_ to put a mesage in chat each time a new offer is created. <b
 <br>
 
 ## **Chat Bot Icon** <br>
+Any Unicode character can be used as a chatbot icon. Just past the code for that character in this field. <br>
+Learn more about Unicode characters at this [link](https://en.wikipedia.org/wiki/List_of_Unicode_characters), ,br>
 ![](https://i.imgur.com/rNTv93g.png)
 
 
