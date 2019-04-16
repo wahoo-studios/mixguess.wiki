@@ -1,4 +1,4 @@
-You can easily create your own customized spark buttons in MixGuess.
+**Create your own customized spark buttons in MixGuess.**
 
 ## **Benefits of MixGuess spark buttons:**
 
