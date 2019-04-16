@@ -12,8 +12,8 @@ When Whisper Award Command is set to "on", a message will be wishpered to the bo
 <br>
 <br>
 
-## **Give Currency command** <br>
-Information foes here. <br>
+## **Give Currency Command** <br>
+Information goes here. <br>
 ![](https://i.imgur.com/cuirsfH.png)
 <br>
 <br>
