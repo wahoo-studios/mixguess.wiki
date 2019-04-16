@@ -9,14 +9,14 @@ MixGuess is in BETA.  Some features are experimental or incomplete.
 
 **MixGuess** is a guessing game played by viewers while a streamer plays **any game** or streams **any content**.
 
-Players guess about events in the stream ("Will UltraBob win this match?"), using *stars* (a made-up currency) and compete with each other in leaderboards.
+Players guess about events in the stream ("Will UltraBob win this match?"), using **stars** (a made-up currency) and compete with each other in leaderboards.
 
 MixGuess can be
 [automated](https://github.com/wahoo-studios/mixguess/wiki/Hosting-Guide-(Automated-Fortnite)) with some games, in which case offers are automatically made, results are calculated, and stars are awarded without any effort from the streamer or stream moderators.
 
 Or, **moderators** can take over and [make their own offers](https://github.com/wahoo-studios/mixguess/wiki/Editing-MixGuess-Guide-(Moderated)) with any game or any content.
 
-MixGuess is a MixPlay experience, so it can't run at the same time as other MixPlay interactives, like spark boards.  This is a current limitation of Mixer.  MixGuess has a simple [Spark Board](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) built in so you can still offer spark dumps and other viewer-initiated actions.
+MixGuess is a **MixPlay** experience, so it can't run at the same time as other MixPlay interactives, like spark boards.  This is a current limitation of Mixer.  MixGuess has a simple [Spark Board](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) built in so you can still offer spark dumps and other viewer-initiated actions.
 
 This wiki provides detailed information on the many features and capabilities of MixGuess.
 <br>
