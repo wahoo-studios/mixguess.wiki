@@ -35,9 +35,11 @@ This is the effect that will be turned on and off<br>
 ![](https://i.imgur.com/BiTz7YG.png)
 
 ## **Button Icon**
-This icon shows up in the MixGuess leaderboard when a viewer presses the button during a round.  If a viewer wins a round with one of these icons in the leaderboard, that icon is carried into the long-term daily wins leaderboard.<br><br>
-This is designed as a way to for users to show off in MixGuess leaderboards that they've donated sparks to the channel.<br><br>
-Paste any unicode character in the text box. <br>
+This icon shows up in the MixGuess leaderboard when a viewer presses the button during a round.  If a viewer wins a round with one of these icons in the leaderboard, that icon is carried into the long-term daily wins leaderboard.
+
+This is designed as a way to for users to show off in MixGuess leaderboards that they've donated sparks to the channel.
+
+Paste any unicode character in the text box.
 ![](https://i.imgur.com/fuQRDWD.png)
 
 ## **Spark Cost**
@@ -57,9 +59,15 @@ This is the message that will appear in chat when the user presses the donate bu
 ![](https://i.imgur.com/7i9DjPa.png)
 
 You can use Keywords in the message to do things like use the viewer's name. <br>
-*Keywords*
--one
--two
+**Keywords**
+- [icon] the button icon
+- [player] the viewer who pressed the button
+- [sparks] the spark cost of the button
+- [presscount] the number of times the button has been pressed, out of the number needed
+- [needcount] the number of presses needed to run the final chatbot command
+
+*Example use of keywords:*
+*[icon]* *[player]* spent *[sparks]* sparks to press the dance button for the *[presscount]*/*[needcount]* time.
 
 ## **Create a Blank Space**
 If you change the button type from "standard" to "space", a blank space will appear in the spark button layout.<br>
