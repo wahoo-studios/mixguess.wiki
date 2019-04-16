@@ -35,9 +35,9 @@ This is the effect that will be turned on and off<br>
 ![](https://i.imgur.com/BiTz7YG.png)
 
 ## **Button Icon**
-This icon shows up in the MixGuess leaderboard when a viewer presses the button during a round.  If a viewer wins a round with one of these icons in the leaderboard, that icon is carried into the long-term daily wins leaderboard.<br>
-This is designed as a way to for users to show off in MixGuess leaderboards that they've donated sparks to the channel.<br>
-Paste any uniicode character in the text box. <br>
+This icon shows up in the MixGuess leaderboard when a viewer presses the button during a round.  If a viewer wins a round with one of these icons in the leaderboard, that icon is carried into the long-term daily wins leaderboard.<br><br>
+This is designed as a way to for users to show off in MixGuess leaderboards that they've donated sparks to the channel.<br><br>
+Paste any unicode character in the text box. <br>
 ![](https://i.imgur.com/fuQRDWD.png)
 
 ## **Spark Cost**
