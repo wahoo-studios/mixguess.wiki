@@ -1,3 +1,5 @@
+**If your channel already has channel currency in place, you can use MixGuess to award that channel currency.** <br>
+
 ## **Award Channel Currency** <br>
 When Award Channel Currency is set to "on", channel currency is awarded to the winner of each round. <br>
 ![](https://i.imgur.com/wt0ZXLK.png)
