@@ -5,7 +5,7 @@ When Award Channel Currency is set to "on", channel currency is awarded to the w
 <br>
 
 ## **Whisper Award Command** <br>
-When Whisper Award Command is set to "on", a message will be wishpered to the winner informing them that they have recieved channel currency for the win. <br>
+When Whisper Award Command is set to "on", a message will be wishpered to the bot that is already set up in your channel to award currency. <br>
 ![](https://i.imgur.com/fPghCC1.png)
 <br>
 <br>
