@@ -66,7 +66,7 @@ You can use Keywords in the message to do things like use the viewer's name. <br
 - [presscount] the number of times the button has been pressed, out of the number needed
 - [needcount] the number of presses needed to run the final chatbot command
 
-*Example use of keywords:*
+**Example use of keywords:**
 *[icon]* *[player]* spent *[sparks]* sparks to press the dance button for the *[presscount]*/*[needcount]* time.
 
 ## **Create a Blank Space**
