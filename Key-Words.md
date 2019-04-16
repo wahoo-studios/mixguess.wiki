@@ -1,12 +1,18 @@
-Keywords can be used in offer descriptions and chat text. The game will automatically replace any keyword with the correct text. For example: "Will [streamer] win the game?" will be shown to players as "Will Bobby win the game?"
+Keywords are special words that can be used in offer descriptions and chat text. The game will automatically replace any keywords it finds with the correct text. Square brackets are used to let Mixguess know when it should look for a matching keyword.
 <br>
+
+**Example:**
+<br>
+"Will [streamer] win the game?" will be shown to players as "Will Hoppity Jones win the game?"
+<br>
+
 The Keywords menu allows you to customize the default keywords as well as add your own.
 <br>
 
 Example Keywords:<br>
-* **Streamer**: Replaced with the name of the current streamer
-* **Game**: Replaced with the name of the game. 
-* **Winner**: Replaced with the round winner.
+* **Streamer**: Replaced with your Mixer user name
+* **Game**: Replaced with the name of the game you're streaming (as set in your broadcast dashboard on Mixer)  
+* **Winner**: Replaced with the name of the round winner.
 
 ![](https://i.imgur.com/4obVg3T.png) <br>
 The words on the left are the words typed into toffers and chat messages. <br>
