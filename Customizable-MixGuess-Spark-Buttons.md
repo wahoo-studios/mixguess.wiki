@@ -66,33 +66,40 @@ If you change the button type from "standard" to "space" a blank space will appe
 In order to limit the viewers from rapidly pressing the same button over and over a cool down period takes effect before the user can press the button a second time. This is where you can adjust these settings. <br>
 ![](https://i.imgur.com/qssYgQq.png)
 
-**Cooldown With Group**<br>
+**Cooldown with Group**<br>
 If this button is "on". The cooldown period applies to all viewers. If one viewer presses the button no one can press it again during the cooldown period. If it is off, the cooldown only applies to the individual viewer. These two values can be adjusted independently below.<br>
 ![](https://i.imgur.com/qssYgQq.png)
 
-**Button Cooldwon Value**<br>
+**Button Cooldown Value**<br>
+This value is used for the cooldown length for everyone if the "Cooldown with Group" toggle is on. <br>
 ![](https://i.imgur.com/GTKfDVE.png)
 
 **Individual User Cooldown Value**<br>
+This value allows the individual cooldown length to be different from the value for the entire group. This is often longer than the group cooldown time. This keeps a single user from constantly pressing the same button. <br>
 ![](https://i.imgur.com/CibWzW3.png)
 
 ## **Button Commands**<br>
-You can use this button to execute other commands.<br>
+This field executes other commands when the spark button is pressed.<br>
 ![](https://i.imgur.com/ncfXXhL.png)
 
 **Whisper Command** <br>
+This field is used to whisper messages when a spark button is pressed. <br>
 ![](https://i.imgur.com/De5glx2.png)
 
 **Target Chat Bot** <br>
+The Chat Bot you would like to deliver messaging can be specified here. <br>
 ![](https://i.imgur.com/r0PMlSN.png)
 
 **Press Count** <br>
+Description here. <br>
 ![](https://i.imgur.com/CAWlr9r.png)
 
 **Button Command Delay** <br>
+Description here. <br>
 ![](https://i.imgur.com/r0PMlSN.png)
 
 **Button Command String** <br>
+Description here. <br>
 ![](https://i.imgur.com/c6DUAJ5.png)
 
 
