@@ -4,7 +4,7 @@ You can easily create your own customized spark buttons in MixGuess.
 
 * **Mobile** and **console** versions are **automatically** generated without any extra effort
 * The **screen size** of your stream remains as **large** as possible.
-* Spark buttons can **effect and improve the MixGuess game**
+* Spark buttons can **affect and improve the MixGuess game**
 
 ## **Editing Spark Buttons**
 
