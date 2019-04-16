@@ -1,4 +1,4 @@
-Keywords can be used in offer descriptions and chat text. The game will automatically replace any keyword with the correct text. For example: "Will [streamer] win the game?" will be show to players as "Will Bobby win the game?"
+Keywords can be used in offer descriptions and chat text. The game will automatically replace any keyword with the correct text. For example: "Will [streamer] win the game?" will be shown to players as "Will Bobby win the game?"
 <br>
 The Keywords menu allows you to customize the default keywords as well as add your own.
 <br>
