@@ -1,5 +1,5 @@
 ## **Enable Bot**<br>
-Turn on Enable Bot to enable ChatBot that can report MixGuess activity, <br>
+Turn on _Enable Bot_ to enable ChatBot that can report MixGuess activity, <br>
 ![](https://i.imgur.com/vGnMOST.png)
 <br>
 <br>
