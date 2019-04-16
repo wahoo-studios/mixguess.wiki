@@ -43,7 +43,7 @@ Each customization attribute is optional. In the case that they are missing from
 <br>
 <br>
 
-## **Change Star Sound** <br>
+## **Change Stars Sound** <br>
 * **“sound”** is the sound that will play when currency is given to the player as well as when the player places a guess.`
   * Try to keep this file small to conserve storage space and bandwidth.`
   * This sound should be short (less than half a second) and should sound decent when layered over itself multiple times.`
