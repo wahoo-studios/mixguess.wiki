@@ -1,14 +1,17 @@
 ## **Enable Bot**<br>
+Turn on Enable Bot to enable ChatBot that can report MixGuess activity, <br>
 ![](https://i.imgur.com/vGnMOST.png)
 <br>
 <br>
 
 ## **Round Start** <br>
+Turn _Round Start_ on to put a message in chat when each round starts. <br>
 ![](https://i.imgur.com/zt2PvMA.png)
 <br>
 <br>
 
 ## **New Offer** <br>
+Trun on _New Offer_ to put a mesage in chat each time a new offer is created. <br>
 ![](https://i.imgur.com/znD1vXS.png)
 <br>
 <br>
