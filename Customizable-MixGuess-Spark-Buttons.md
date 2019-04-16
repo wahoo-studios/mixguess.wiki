@@ -28,7 +28,7 @@ You can toggle the button on and off <br>
 ![](https://i.imgur.com/WrzJJ39.png)
 
 ## **Button Press Effect**
-You can turn on and off the star effect that appears when the viewer presses the button<br>
+You can turn on and off the spark effect that appears when the viewer presses the button<br>
 ![](https://i.imgur.com/XO9SX5N.png)
 
 This is the effect that will be turned on and off<br>
