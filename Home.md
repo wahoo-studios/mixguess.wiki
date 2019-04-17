@@ -23,7 +23,7 @@ This wiki provides detailed information on the many features and capabilities of
 <br>
 
 **[How To Play (Stream Viewers)](https://github.com/wahoo-studios/mixguess/wiki/Stream-Viewer's-How-to-Play-Description)**<br>
-**[MixGuess Guide (Automated Fortnite)](https://github.com/wahoo-studios/mixguess/wiki/Hosting-Guide-(Automated-Fortnite))**<br>
+**[MixGuess Quick Start (Fortnite)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Quick-Start-(Fortnite))**<br>
 **[MixGuess Guide (Moderated)](https://github.com/wahoo-studios/mixguess/wiki/Editing-MixGuess-Guide-(Moderated))** <br>
 **[Moderator Settings](https://github.com/wahoo-studios/mixguess/wiki/Moderator-Settings)** <br>
 
