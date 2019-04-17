@@ -30,7 +30,7 @@ There’s a display at the top of the screen that tries to tell you what’s goi
 
 # To Avoid Trouble with the Automated System
 
-Don’t let any images/UI (like overlays, shoutouts, sub notifications, giveaway announcements, etc.) appear in the **upper-right **of the stream over (or near) the Fortnite scoreboard.  This will do bad things, like ending rounds early.
+Don’t let any images/UI (like overlays, shoutouts, sub notifications, giveaway announcements, etc.) appear in the **upper-right** of the stream over (or near) the Fortnite scoreboard.  This will do bad things, like ending rounds early.
 
 ![](https://i.imgur.com/bcJ1t3C.png)
 
