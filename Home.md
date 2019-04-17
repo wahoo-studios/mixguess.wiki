@@ -14,7 +14,7 @@ Players guess about events in the stream ("Will UltraBob win this match?"), usin
 MixGuess can be
 [automated](https://github.com/wahoo-studios/mixguess/wiki/Hosting-Guide-(Automated-Fortnite)) with some games, in which case offers are automatically made, results are calculated, and stars are awarded without any effort from the streamer or stream moderators.
 
-Or, **moderators** can take over and [make their own offers](https://github.com/wahoo-studios/mixguess/wiki/Editing-MixGuess-Guide-(Moderated)) with any game or any content.
+Or, **moderators** can take over and [make their own offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated)) with any game or any content.
 
 MixGuess is a **MixPlay** experience, so it can't run at the same time as other MixPlay interactives, like sound boards.  This is a current limitation of Mixer.  MixGuess has a simple [Spark Board](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) built in so you can still offer spark dumps and other viewer-initiated actions.
 
@@ -25,7 +25,7 @@ This wiki provides detailed information on the many features and capabilities of
 **[Hot To Play (Stream Viewers)](https://github.com/wahoo-studios/mixguess/wiki/How-to-Play-(for-Viewers))**<br>
 **[MixGuess Quick Start (Fortnite)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Quick-Start-(Fortnite))**<br>
 **[MixGuess Quick Start (Moderated)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Quick-Start-(Moderated))** <br>
-**[MixGuess Complete Guide (Moderated)](https://github.com/wahoo-studios/mixguess/wiki/Editing-MixGuess-Guide-(Moderated))**
+**[MixGuess Complete Guide (Moderated)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))**
 <br>
 <br>
 
