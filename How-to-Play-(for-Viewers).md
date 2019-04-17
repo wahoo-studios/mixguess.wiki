@@ -1,6 +1,8 @@
 ## Making Guesses
 
-* **Offers** appear on the left side of the stream.  **Make guesses** by moving your mouse over an offer and selecting **Yes** or **No**.
+* **Offers** appear on the left side of the stream.
+
+* **Make guesses** by moving your mouse over an offer and selecting **Yes** or **No**.
 
 * You'll **win Stars** for correct guesses, but any Stars used on an incorrect guess are lost.
 
