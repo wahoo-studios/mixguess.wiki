@@ -9,7 +9,6 @@ Then press the _Chat Bot Settings_ button.
 ![](https://i.imgur.com/eVjGsFA.png) <br>
 Then press the _Channel Currency Support_ button. 
 
-
 ## **Channel Currency**
 **If you use a channel currency**, you have the option of awarding it to the winners of each MixGuess round. This works by having the MixGuess chatbot pass a chat command to your existing chatbot which then awards the currency.
 
