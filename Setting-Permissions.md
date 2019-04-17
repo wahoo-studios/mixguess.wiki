@@ -16,6 +16,7 @@ Turning on these permissions will allow the MixGuess developers to help troubles
 * WahooBunny
 * Marmosetofdeath
 * WahooDevColton
+
 and a couple of Mixer staff members.
 
 ### Moderators
