@@ -18,7 +18,7 @@
 
 Click the gear icon to get to settings, click on **Mod Permissions**, and give "Run Game" permissions to the moderators you want.
 
-Make sure they have a copy of the MixGuess moderator instructions, and let them handle everything else.
+Make sure they have a copy of the [MixGuess moderator instructions](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated)), and let them handle everything else.
 
 
 ## For Best Results
