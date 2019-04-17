@@ -18,7 +18,8 @@ Or, **moderators** can take over and [make their own offers](https://github.com/
 
 MixGuess is a **MixPlay** experience, so it can't run at the same time as other MixPlay interactives, like sound boards.  This is a current limitation of Mixer.  MixGuess has a simple [Spark Board](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) built in so you can still offer spark dumps and other viewer-initiated actions.
 
-This wiki provides detailed information on the many features and capabilities of MixGuess.
+This wiki provides detailed information on the many features and capabilities of MixGuess. <br>
+**[Search the MixGuess Wiki](https://github.com/wahoo-studios/mixguess/search?type=Wikis)**
 <br>
 <br>
 
