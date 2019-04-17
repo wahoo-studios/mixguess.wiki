@@ -25,8 +25,11 @@ This wiki provides detailed information on the many features and capabilities of
 **[How To Play (Stream Viewers)](https://github.com/wahoo-studios/mixguess/wiki/Stream-Viewer's-How-to-Play-Description)**<br>
 **[MixGuess Quick Start (Fortnite)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Quick-Start-(Fortnite))**<br>
 **[MixGuess Quick Start (Moderated)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Quick-Start-(Moderated))** <br>
-**[MixGuess Complete Guide (Moderated)](https://github.com/wahoo-studios/mixguess/wiki/Editing-MixGuess-Guide-(Moderated))** <br>
-**[Moderator Settings](https://github.com/wahoo-studios/mixguess/wiki/Moderator-Settings)** <br>
+**[MixGuess Complete Guide (Moderated)](https://github.com/wahoo-studios/mixguess/wiki/Editing-MixGuess-Guide-(Moderated))**
+<br>
+<br>
+
+**[Moderator Settings](https://github.com/wahoo-studios/mixguess/wiki/Moderator-Settings)** 
 
 * Mod View
 * Audio
@@ -38,6 +41,12 @@ This wiki provides detailed information on the many features and capabilities of
      * [Channel Currency](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support)
 * [Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)
 * Feedback
+<br>
+<br>
+
+**[Mix It Up with MixGuess](https://github.com/wahoo-studios/mixguess/wiki/Mix-It-Up-with-MixGuess)**
+<br>
+<br>
 
 **[UI Customization](https://github.com/wahoo-studios/mixguess/wiki/UI-Customization)** <br>
 * UI Color
