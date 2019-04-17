@@ -1,4 +1,19 @@
-If you use a channel currency, you have the option of awarding it to the winners of each MixGuess round. This works by having the MixGuess chatbot pass a chat command to your existing chatbot which then awards the currency.
+![](https://i.imgur.com/n3ySbZx.png) <br>
+The channel currency options can be found by clicking on the _Settings_ button. 
+<br>
+<br>
+
+![](https://i.imgur.com/N7Nx8KX.png)<br>
+Then press the _Chat Bot Settings_ button.
+<br>
+<br>
+
+![](https://i.imgur.com/eVjGsFA.png) <br>
+Then press the _Channel Currency Support_ button. 
+<br>
+<br>
+
+**If you use a channel currency**, you have the option of awarding it to the winners of each MixGuess round. This works by having the MixGuess chatbot pass a chat command to your existing chatbot which then awards the currency.
 
 For this feature to work your existing chatbot must support a command to award currency, such as "!add playerName 100"
 
@@ -34,4 +49,5 @@ Set Whisper Award Command to "On" if you wish to have MixGuess whisper the chat 
 If you have set Whisper Award Command to on to whisper you will need to have the name of the chatbot responsible for awarding channel currency here. MixGuess will make its best attempt to automatically pick the correct target, but you can type in a different name if needed.
 
 ## **Chat Message Preview** <br>
-
+![](https://i.imgur.com/IVnGvmu.png) <br>
+A preview of the chat message is displayed on the left.
