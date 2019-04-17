@@ -1,13 +1,5 @@
 ## **Settings Location**
-
-![](https://i.imgur.com/n3ySbZx.png) <br>
-The channel currency options can be found by clicking on the _Settings_ button. 
-
-![](https://i.imgur.com/N7Nx8KX.png)<br>
-Then press the _Chat Bot Settings_ button.
-
-![](https://i.imgur.com/eVjGsFA.png) <br>
-Then press the _Channel Currency Support_ button. 
+<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/N7Nx8KX.png" width="" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/eVjGsFA.png" width="" height="28">
 
 ## **Channel Currency**
 **If you use a channel currency**, you have the option of awarding it to the winners of each MixGuess round. This works by having the MixGuess chatbot pass a chat command to your existing chatbot which then awards the currency.
