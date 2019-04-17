@@ -56,6 +56,6 @@ We’re happy to be there in chat when you’re trying this out.  We can help wa
 
 # Feedback
 
-Feel free to make suggestions or report bugs [here](https://aka.ms/MixGuessBugReporter)
+Feel free to make suggestions or report bugs [here](https://aka.ms/MixGuessBugReporter).
 
 <!-- Docs to Markdown version 1.0β17 -->
