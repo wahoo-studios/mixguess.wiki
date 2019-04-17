@@ -11,20 +11,20 @@ Then press the _Chat Bot Settings_ button.
 <br>
 
 ## **Enable Bot**<br>
-Turn on _Enable Bot_ to enable ChatBot that can report MixGuess activity, <br>
-![](https://i.imgur.com/vGnMOST.png)
+![](https://i.imgur.com/vGnMOST.png) <br>
+Turn on _Enable Bot_ to enable ChatBot that can report MixGuess activity with chat messages.
 <br>
 <br>
 
 ## **Round Start** <br>
-Turn _Round Start_ on to put a message in chat when each round starts. <br>
-![](https://i.imgur.com/zt2PvMA.png)
+![](https://i.imgur.com/zt2PvMA.png) <br>
+Turn _Round Start_ on to put a message in chat at the begining of each round.
 <br>
 <br>
 
 ## **New Offer** <br>
-Trun on _New Offer_ to put a mesage in chat each time a new offer is created. <br>
-![](https://i.imgur.com/znD1vXS.png)
+![](https://i.imgur.com/znD1vXS.png) <br>
+Trun on _New Offer_ to put a mesage in chat each time a new offer is created.
 <br>
 <br>
 
