@@ -44,7 +44,7 @@ If you need to spend time in a Fortnite **settings** screen, please do that outs
 *   Make sure the **ChatBot** is enabled.
     * The bot will announce each new offer in your chat channel.  This can help you keep track of what people are guessing on, without you needing to watch the MixGuess screen.
     *   The **ChatBot** will also announce when people use **Spark Buttons** inside MixGuess.  Otherwise their spark spend will go unnoticed.
-*   Minimize the MixGuess app.  It will reduce CPU usage.
+*   Minimize the MixGuess app to reduce CPU usage.
 *   **Talk about offers** as they come up to help engage viewers in guessing.
 *   Remind viewers to **turn on MixPlay** from time to time.  It’s not on by default on some platforms, and the only way some people will hear about it is from you.
 *   Set Fortnite HUD at 100% scale
