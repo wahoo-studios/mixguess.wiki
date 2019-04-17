@@ -44,6 +44,10 @@ This wiki provides detailed information on the many features and capabilities of
 <br>
 <br>
 
+**[Setting Permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions)**
+<br>
+<br>
+
 **[Mix It Up with MixGuess](https://github.com/wahoo-studios/mixguess/wiki/Mix-It-Up-with-MixGuess)**
 <br>
 <br>
