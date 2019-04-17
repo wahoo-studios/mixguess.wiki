@@ -22,7 +22,7 @@ This wiki provides detailed information on the many features and capabilities of
 **[Search the MixGuess Wiki](https://github.com/wahoo-studios/mixguess/search?type=Wikis)**
 <br>
 <br>
-**[Hot To Play (Stream Viewers)](https://github.com/wahoo-studios/mixguess/wiki/How-to-Play-(for-Viewers))**<br>
+**[How To Play (Stream Viewers)](https://github.com/wahoo-studios/mixguess/wiki/How-to-Play-(for-Viewers))**<br>
 **[MixGuess Quick Start (Fortnite)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Quick-Start-(Fortnite))**<br>
 **[MixGuess Quick Start (Moderated)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Quick-Start-(Moderated))** <br>
 **[MixGuess Complete Guide (Moderated)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))**
