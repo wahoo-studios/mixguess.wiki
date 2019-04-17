@@ -12,12 +12,12 @@ This permission allows a viewer to make guess offers, start and end rounds, and 
 The channel owner is listed at the top.  If you want to see moderator ui when viewering your own stream in a browser, you'll need to give yourself permissions.
 
 ### MixGuess Devs
-Turning on these permissions will allow the MixGuess developers to help troubleshoot and fix things while you're streaming.  The Mixer accounts this gives permission to are:
+Turning on these permissions will allow the MixGuess developers to help troubleshoot and fix things while you're streaming.  This currently gives permission to
 * WahooBunny
 * Marmosetofdeath
 * WahooDevColton
 
-and a couple of Mixer staff members.
+and some Mixer staff members.
 
 ### Moderators
 
