@@ -1,0 +1,36 @@
+The streamer can give some editing permissions to viewers in the stream, so they can help out with moderating MixGuess.  This is not limited to moderators - anyone can be given permissions.
+
+In the MixGuess app, click on settings and then Mod Permissions
+
+### Edit Settings
+This permission allows a viewer to edit spark buttons, chat bot settings, and other settings.
+
+### Run Game
+This permission allows a viewer to make guess offers, start and end rounds, and other things involved in running a round of guessing.  This will _not_ allow editing of spark buttons.
+
+### Owner
+The channel owner is listed at the top.  If you want to see moderator ui when viewering your own stream in a browser, you'll need to give yourself permissions.
+
+### MixGuess Devs
+Turning on these permissions will allow the MixGuess developers to help troubleshoot and fix things while you're streaming.  The Mixer accounts this gives permission to are:
+* WahooBunny
+* Marmosetofdeath
+* WahooDevColton
+* Mobius5150
+* GRINKE
+
+### Moderators
+
+Channel Moderators are listed by default, but not given permissions until you assign them.
+
+### Others
+
+You can manually add users by name, if they're not already listed.
+
+After adding a user by name, remember to turn on the permissions you want for that user.
+
+Any such users with _no_ permissions listed are removed from the list when you close the permissions menu, to keep the list clean.
+
+### Platforms
+
+Moderator controls are only shown on browsers.  Mobile and Xbox users can't moderate mixguess.
