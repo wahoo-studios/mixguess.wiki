@@ -29,7 +29,7 @@ You can manually add users by name, if they're not already listed.
 
 After adding a user by name, remember to turn on the permissions you want for that user.
 
-Any such users with _no_ permissions listed are removed from the list when you close the permissions menu, to keep the list clean.
+Any manually-added users with _no_ permissions listed are removed from the list when you close the permissions menu, to keep the list cleaned up.
 
 ### Platforms
 
