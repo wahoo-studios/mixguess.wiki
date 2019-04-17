@@ -4,12 +4,12 @@
 
 
 
-*   Extract the contents of the zip file, if you haven’t already
+*   Run the installer, if you haven’t already
 *   Make sure your **channel game** is set to Fortnite
 *   Stop any interactive you already have running (kill sound boards)
-*   Run **start.bat**
+*   Run **MixGuess**
 *   Approve with mixer if prompted (a browser window will pop up the first time)
-*   Turn on the **Chat Bot** and approve with a bot account (_optional, but useful!_)
+*   Approve a Chat Bot account (or use your main account if you don't mind chat messages coming from your account)
 *   Press the **Start Automated Game** button
 *   Start playing Fortnite
 
