@@ -1,6 +1,6 @@
 ## Making Guesses
 
-* **Offers** appear on the left side of the stream.
+* **Offers** of things to guess on appear on the left side of the stream.
 
 * **Make guesses** by moving your mouse over an offer and selecting **Yes** or **No**.
 
