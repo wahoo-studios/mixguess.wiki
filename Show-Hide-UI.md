@@ -5,11 +5,7 @@
 
 ## **Action Log** <br>
 ![](https://i.imgur.com/EBv4Zle.png)<br>
-When the _Action Log_ is turned on, information about events appear in this log. The Action Log records the following events: <br>
-* ????
-* ????
-* ???? 
-<br>
+The Action Log feature is currently disabled, so turning this on and off does nothing useful.  Feel free to switch it back and forth anyway.
 <br>
 
 ## **Give Stars UI** <br>
