@@ -22,10 +22,6 @@ Trun on _New Offer_ to put a mesage in chat each time a new offer is created. <b
 <br>
 <br>
 
-## **Occasionally Explain**<br>
-![](https://i.imgur.com/30XNAfv.png)
-<br>
-<br>
 
 ## **Chat Bot Icon** <br>
 Any Unicode character can be used as a chatbot icon. Just past the code for that character in this field. <br>
@@ -34,27 +30,38 @@ Any Unicode character can be used as a chatbot icon. Just past the code for that
 Learn more about Unicode characters at this [link](https://en.wikipedia.org/wiki/List_of_Unicode_characters). <br>
 
 ## **Round End** <br>
-![](https://i.imgur.com/8yQncYU.png)
+![](https://i.imgur.com/8yQncYU.png) <br>
+Send a chat message at the end of each round and call out the round winners in chat.
 <br>
 <br>
 
 ## **Resolved Offers** <br>
-![](https://i.imgur.com/8WjfYTE.png)
+![](https://i.imgur.com/8WjfYTE.png)<br>
+Pose a message in chat everry time and offer is resolved. It will include the reason for the resolution, if one has been entered by the modertator. 
+<br>
+<br>
+
+## **Occasionally Explain**<br>
+![](https://i.imgur.com/30XNAfv.png) <br>
+When this option is on messages appear in chat at set intervals. These messages can inform new viewers about MixGuess. 
 <br>
 <br>
 
 ## **Chat Bot Reminder Time** <br>
-![](https://i.imgur.com/a5hT0Ma.png)
+![](https://i.imgur.com/a5hT0Ma.png) <br>
+Set the time in between the chat bot reminder messages.
 <br>
 <br>
 
 ## **Chat Bot Reminder Text Part 1** <br>
-![](https://i.imgur.com/QzyU1l8.png)
+![](https://i.imgur.com/QzyU1l8.png) <br>
+The first part of the rminder message goes here.
 <br>
 <br>
 
 ## **Chat Bot Reminder Text Part 2** <br>
-![](https://i.imgur.com/T2shSYb.png)
+![](https://i.imgur.com/T2shSYb.png) <br>
+If you would like to send a longer message, put the second half here.
 <br>
 <br>
 
