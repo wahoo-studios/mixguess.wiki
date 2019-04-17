@@ -144,7 +144,7 @@ TODO: Add instructions here, or link to another page about how. <br>
 **Target Chat Bot**
 
 ![](https://i.imgur.com/r0PMlSN.png) <br>
-If the W_hisper Button Command_ is on, a message will be sent to this chat bot.<br>
+If the _Whisper Button Command_ is on, a message will be sent to this chat bot.<br>
 <br>
 <br>
 
