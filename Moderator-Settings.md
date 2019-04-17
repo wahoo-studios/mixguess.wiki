@@ -1,5 +1,5 @@
-Click on the settings button to open the moderator settings menu.<br>
-![](https://i.imgur.com/n3ySbZx.png)
+## **Settings Button**
+<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28">
 <br>
 <br>
 
