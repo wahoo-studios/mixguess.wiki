@@ -36,7 +36,7 @@ This wiki provides detailed information on the many features and capabilities of
 * [Show/Hide UI](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI)
 * [Customize UI (participants)](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI)
 * Participant UI
-* [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Key-Words)
+* [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Keywords)
 * [Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)
      * [Channel Currency](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support)
 * [Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)
