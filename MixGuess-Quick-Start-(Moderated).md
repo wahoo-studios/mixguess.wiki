@@ -6,19 +6,19 @@
 
 
 
-*   Extract the contents of the zip file
+*   Run the installer, if you haven’t already
 *   Stop any interactive you already have running (kill sound boards)
-*   Run **start.bat**
+*   Run MixGuess
 *   Authenticate with mixer if prompted
-*   Turn on the **Chat Bot** and approve with a bot account (_optional, but useful!_)
+*   Approve a Chat Bot account (or any account you want MixGuess to use for chat messages)
 *   Press the **Start Moderated Game** button
 
 
 ## Give Mods Permissions:
 
-Click the gear icon to get to settings, click on **Mod Permissions**, and give permissions to the moderators you want.
+Click the gear icon to get to settings, click on **Mod Permissions**, and give "Run Game" permissions to the moderators you want.
 
-Make sure they have a copy of the MixGuess Guide document, and let them handle everything else.
+Make sure they have a copy of the MixGuess moderator instructions, and let them handle everything else.
 
 
 ## For Best Results
