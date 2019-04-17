@@ -18,4 +18,4 @@ Example Keywords:<br>
 * The words on the left are the words typed into offers and chat messages. <br>
 * The words to the right are the words that replace the words to the left. This is what the user actually sees. <br>
 
-The keywords listed on this menu can be used anywhere within the game. Additional keywords may be used in specific instances in the game, such as with button commands or when using the Award Channel Currency feature.
+The keywords listed on this menu can be used several places within the game, primarily in offer descriptions and chat messages. Additional keywords may be used in specific instances in the game, such as with button commands or when using the Award Channel Currency feature.
