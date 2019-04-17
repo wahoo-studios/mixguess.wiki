@@ -27,7 +27,7 @@ Adjust the number of Stars that will be given to all players. The Edit button al
 
 ## **Round Controls** <br>
 ![](https://i.imgur.com/E5gWOPu.png) <br>
-Moderators can end rounds at any point if this button is on. When a round ends, a winner will be displayed and a new round will begin.
+Moderators can end rounds at any point if this option is on. When a round ends, a winner will be displayed and a new round will begin. If the round is ended while using the Autofeed, a new round will not begin until the streamer starts a new game.
 <br>
 <br>
 
