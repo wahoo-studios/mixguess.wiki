@@ -13,7 +13,7 @@ From the MixGuess app, you can use the button at the top of the window to discon
 
 Whenever the app is disconnected, the MixGuess interactive experience won't show up in your stream, and you can run other MixPlay interactives like sound boards.
 
-MixGuess will keep its current state, so when you reconnect it will have the same leaderboards and active offers, if any.
+MixGuess will keep its current state, so when you reconnect, it will have the same leaderboards and active offers you had before you disconnected.
 
 The hotkeys for this feature are:
 * ALT-C : Connect
