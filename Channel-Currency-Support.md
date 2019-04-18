@@ -59,6 +59,9 @@ Make sure the chat command isn't limited by a cooldown.
 Commands->Edit Command->Usage Requirements->Cooldown->Cooldown (seconds) should be set to 0
 
 ### The add currency command works when I try it but doesn't work when MixGuess does it
+
+Is the chatbot enabled? Make sure "Enable Bot" is set to "On" in Settings->Chat Bot Settings
+
 Does the command require user permissions the MixGuess chat bot account doesn't have?
 
 **Mix It Up**<br>
