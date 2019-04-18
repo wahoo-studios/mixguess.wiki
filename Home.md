@@ -40,18 +40,17 @@ This wiki provides detailed information on the many features and capabilities of
 * [Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)
      * [Channel Currency](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support)
 * [Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)
-* Feedback
-<br>
-<br>
+* Feedback <br>
 
-**[Setting Permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions)**
+**Host Specific Settings**
+* [Setting Permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions) <br>
+* Autofeed Settings 
 <br>
 <br>
 
 **[Mix It Up with MixGuess](https://github.com/wahoo-studios/mixguess/wiki/Mix-It-Up-with-MixGuess)**
 <br>
 <br>
-
 **[UI Customization](https://github.com/wahoo-studios/mixguess/wiki/UI-Customization)** <br>
 * UI Color
 * UI Sounds
