@@ -1,5 +1,5 @@
 
-Mixer only allows *one MixPlay interactive experience at a time** in a stream.
+Mixer only allows **one MixPlay interactive at a time** in a stream.
 
 Sound boards and similar things can't be used at the same time as MixGuess. However, some features have been included with MixGuess to try to reduce this inconvenience:
 
