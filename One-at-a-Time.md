@@ -15,4 +15,6 @@ Whenever the app is disconnected, the MixGuess interactive experience won't show
 
 MixGuess will keep its current state, so when you reconnect it will have the same leaderboards and active offers, if any.
 
-The hotkey for disconnecting is (whatever), in case you want to hook this up to a stream deck button.
+The hotkeys for this feature are:
+* ALT-C : Connect
+* ALT-D : Disconnect
