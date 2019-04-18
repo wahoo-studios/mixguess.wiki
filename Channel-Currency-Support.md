@@ -15,10 +15,12 @@ Set Award Channel Currency to "On" if you would like to award the winners of eac
 
 The amount of currency you wish to give each winner is set in the "Give Currency Amount" value mentioned below.
 
-## **Give Currency command** <br>
+## **Give Currency Command** <br>
 ![](https://i.imgur.com/cuirsfH.png)
 
 This is where you tell the MixGuess chatbot what your chat command for giving channel currency is. It is the command word you would type into chat to give someone your channel currency, "!addpoints" for example.
+
+The message will be sent once for every winner in a round.
 
 The command likely requires specific permissions (such as 'mod') to run. Make sure the account you've linked to the MixGuess chatbot has the appropriate permissions.
 
@@ -38,7 +40,10 @@ Set Whisper Award Command to "On" if you wish to have MixGuess whisper the chat 
 If you have set Whisper Award Command to on to whisper you will need to have the name of the chatbot responsible for awarding channel currency here. MixGuess will make its best attempt to automatically pick the correct target, but you can type in a different name if needed.
 
 ## **Chat Message Preview** <br>
-![](https://i.imgur.com/IVnGvmu.png) <br>
-A preview of the chat message is displayed on the left.
+![](https://i.imgur.com/IVnGvmu.png)
+
+The chat message preview allows you to see exactly what MixGuess will be sending in chat. "[winnername]" is replaced with a reference to the actual winner at the time the message is sent.
 
 ## **Troubleshooting** <br>
+
+
