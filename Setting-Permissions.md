@@ -1,3 +1,9 @@
+## **Settings Location**
+<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/wveDqqJ.png" width="" height="28"> 
+<br>
+<br>
+
+
 The streamer can give some editing permissions to viewers in the stream, so they can help out with moderating MixGuess.  This is not limited to moderators - anyone can be given permissions.
 
 In the MixGuess app, click on settings and then Mod Permissions
