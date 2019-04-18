@@ -131,22 +131,20 @@ These cooldown values can overlap, and if any is still active, the button is dis
 
 Here you can edit details about sending a command to a bot (e.g. to Mix It Up) <br>
 ![](https://i.imgur.com/ncfXXhL.png)
-<br>
-<br>
+
 
 **Whisper Command**
+![](https://i.imgur.com/De5glx2.png)<br>
 
-Switch this on if you want the command to be whispered.<br>
+Switch this on if you want the command to be whispered.
+
 NOTE: Mix It Up won't listen to whispered commands by default - you have to turn this on in Mix It Up settings.
-TODO: Add instructions here, or link to another page about how. <br>
-![](https://i.imgur.com/De5glx2.png)
+TODO: Add instructions here, or link to another page about how.
 
 **Target Chat Bot**
 
 ![](https://i.imgur.com/r0PMlSN.png) <br>
-The command message will be sent to this user.<br>
-<br>
-<br>
+The command message will be sent to this user.
 
 **Press Count**
 
@@ -158,7 +156,7 @@ NOTE:  It's a good idea to include the keywords [presscount] and [needcount] in 
 **Button Command Delay**
 
 ![](https://i.imgur.com/oEoLfUV.png) <br>
-An optional deley, in seconds, can be added from the time that the button is pressed before the command string is sent.
+An optional delay, in seconds, can be added from the time that the button is pressed to when the command string is sent.
 
 **Button Command String**
 
