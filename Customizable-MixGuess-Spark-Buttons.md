@@ -86,7 +86,7 @@ This is the message that will appear in chat when the user presses the donate bu
 <br>
 <br>
 
-## **What are Keywords?**
+## **Using Keywords**
 
 Keywords can be used in the message to include variable information like the viewer's name. <br>
 
@@ -99,16 +99,16 @@ Keywords can be used in the message to include variable information like the vie
 <br>
 <br>
 
-**Example use of keywords:**
+**Example use of keywords:**<br>
 *[icon]* *[player]* spent *[sparks]* sparks to press the dance button for the *[presscount]*/*[needcount]* time.
 <br>
 <br>
 
-## **Create a Blank Space**
+## **Create a Blank Space**<br>
 If you change the button type from "standard" to "space", a blank space will appear in the spark button layout.<br>
 ![](https://i.imgur.com/9suocVM.png)
 
-## **Button Cooldown**
+## **Button Cooldown**<br>
 A cooldown keeps the viewers from rapidly pressing the same button over and over. This is where you can adjust these settings. <br>
 ![](https://i.imgur.com/qssYgQq.png)
 
@@ -116,11 +116,11 @@ A cooldown keeps the viewers from rapidly pressing the same button over and over
 If this switch is on, the button cools down with a group of other buttons.  This cooldown period applies to all viewers. If one viewer presses the button, no one can press it again during the cooldown period.<br>
 ![](https://i.imgur.com/qssYgQq.png)
 
-**Button Cooldown Value**
+**Button Cooldown Value**<br>
 This is a global cooldown for all users for this button.<br>
 ![](https://i.imgur.com/GTKfDVE.png)
 
-**Individual User Cooldown Value**
+**Individual User Cooldown Value**<br>
 This cooldown only applies to individual users, i.e. to keep individual users from pressing the button too frequently. <br>
 ![](https://i.imgur.com/CibWzW3.png)
 
@@ -133,7 +133,7 @@ Here you can edit details about sending a command to a bot (e.g. to Mix It Up) <
 ![](https://i.imgur.com/ncfXXhL.png)
 
 
-**Whisper Command**
+**Whisper Command**<br>
 ![](https://i.imgur.com/De5glx2.png)<br>
 
 Switch this on if you want the command to be whispered.
