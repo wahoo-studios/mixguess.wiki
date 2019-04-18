@@ -138,8 +138,7 @@ Here you can edit details about sending a command to a bot (e.g. to Mix It Up) <
 
 Switch this on if you want the command to be whispered.
 
-NOTE: Mix It Up won't listen to whispered commands by default - you have to turn this on in Mix It Up settings.
-TODO: Add instructions here, or link to another page about how.
+NOTE: Mix It Up won't listen to whispered commands by default - you have to turn this on in Mix It Up settings.  See [this page](https://github.com/wahoo-studios/mixguess/wiki/Mix-It-Up-with-MixGuess) for more info about Mix It Up.
 
 **Target Chat Bot**
 
