@@ -1,11 +1,11 @@
 
 Mixer only allows **one MixPlay interactive at a time** in a stream.
 
-Sound boards and similar things can't be used at the same time as MixGuess. However, some features have been included with MixGuess to try to reduce this inconvenience:
+Sound boards and similar things can't be used at the same time as MixGuess. Some features have been included with MixGuess to try to reduce this inconvenience:
 
 ## MixGuess Spark Buttons
 
-MixGuess has some built-in spark dump buttons that can used as-is or customized. Most of the spark button basic functionality is in MixGuess. In addition there are some advantages of using spark buttons in MixGuess.  Check out [this page](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) for more information.
+MixGuess has some built-in spark buttons that can used as-is or customized. In addition there are some advantages of using spark buttons in MixGuess.  Check out [this page](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) for more information.
 
 ## Connect/Disconnect
 
