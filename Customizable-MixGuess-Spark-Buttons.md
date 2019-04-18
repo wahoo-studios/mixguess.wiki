@@ -144,7 +144,7 @@ TODO: Add instructions here, or link to another page about how. <br>
 **Target Chat Bot**
 
 ![](https://i.imgur.com/r0PMlSN.png) <br>
-The command message will be sent to this chat bot.<br>
+The command message will be sent to this user.<br>
 <br>
 <br>
 
@@ -155,21 +155,14 @@ You can require more than one button press before the command is sent.  Each tim
 
 NOTE:  It's a good idea to include the keywords [presscount] and [needcount] in your button's chat message output so users know what's going on.  For instance:  "[player] pressed this for the [presscount]/[needcount] time".  You may also want to warn them in the tooltip or button label that this is a button that requires multiple presses to take full effect. 
 
-
 **Button Command Delay**
 
 ![](https://i.imgur.com/oEoLfUV.png) <br>
-An optional deley, in seconds, can be added from the time that the button is sent and when the command string is sent.
-<br>
-<br>
+An optional deley, in seconds, can be added from the time that the button is pressed before the command string is sent.
 
 **Button Command String**
 
 ![](https://i.imgur.com/c6DUAJ5.png) <br>
-This message appears in chat when the button is pressed if the chat bot is enabled. The text above this field displays the current chat bot state.
-<br>
-<br>
+This is the command sent when the button is pressed.
 
-
-
-
+Note that the MixGuess chat bot must be enabled for the command to be sent. The text above this field displays the current chat bot state.
