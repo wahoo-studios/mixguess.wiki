@@ -144,17 +144,16 @@ TODO: Add instructions here, or link to another page about how. <br>
 **Target Chat Bot**
 
 ![](https://i.imgur.com/r0PMlSN.png) <br>
-If the _Whisper Button Command_ is on, a message will be sent to this chat bot.<br>
+The command message will be sent to this chat bot.<br>
 <br>
 <br>
 
 **Press Count**
 
 ![](https://i.imgur.com/CAWlr9r.png)<br>
-You can require more than one button press before the command is sent.  Each time the button is pressed, the other messaging and effects for the button will still happen, but 'this' command will not be sent until the required count is reached.<br>
+You can require more than one button press before the command is sent.  Each time the button is pressed, the other messaging and effects for the button will still happen, but 'this' command will not be sent until the required count is reached.
+
 NOTE:  It's a good idea to include the keywords [presscount] and [needcount] in your button's chat message output so users know what's going on.  For instance:  "[player] pressed this for the [presscount]/[needcount] time".  You may also want to warn them in the tooltip or button label that this is a button that requires multiple presses to take full effect. 
-<br>
-<br>
 
 
 **Button Command Delay**
