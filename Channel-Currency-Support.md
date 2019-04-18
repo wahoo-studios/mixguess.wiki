@@ -37,7 +37,7 @@ Set Whisper Award Command to "On" if you wish to have MixGuess whisper the chat 
 ## **Currency Chatbot Name** <br>
 ![](https://i.imgur.com/OdxiiEZ.png)
 
-If you have set Whisper Award Command to on to whisper you will need to have the name of the chatbot responsible for awarding channel currency here. MixGuess will make its best attempt to automatically pick the correct target, but you can type in a different name if needed.
+If you have set Whisper Award Command to "On" you will need to have the name of the chatbot responsible for awarding channel currency here. MixGuess will make its best attempt to automatically pick the correct target, but you can type in a different name if needed.
 
 ## **Chat Message Preview** <br>
 ![](https://i.imgur.com/IVnGvmu.png)
@@ -47,7 +47,7 @@ The chat message preview allows you to see exactly what MixGuess will be sending
 ## **Troubleshooting** <br>
 
 ### Winners aren't getting currency when Whisper Award Command is on
-Check to make sure the chat bot you are messaging allows commands to be whispered.
+Check to make sure the chatbot you are messaging allows commands to be whispered.
 
 **Mix It Up**<br>
 Settings->Chat->Allow commands to be whispered should be set to on
