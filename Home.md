@@ -44,10 +44,11 @@ This wiki provides detailed information on the many features and capabilities of
 
 **Host Specific Settings**
 * [Setting Permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions) <br>
-* Autofeed Settings 
+* [Autofeed Settings](https://github.com/wahoo-studios/mixguess/wiki/Autofeed-Settings) 
 <br>
 <br>
 
+**[One MixPlay at a Time](https://github.com/wahoo-studios/mixguess/wiki/One-at-a-Time)** <br>
 **[Mix It Up with MixGuess](https://github.com/wahoo-studios/mixguess/wiki/Mix-It-Up-with-MixGuess)**
 <br>
 <br>
