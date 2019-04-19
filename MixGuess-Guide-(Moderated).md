@@ -31,7 +31,7 @@ If the streamer will be managing the guessing game, with no mod help, we recomme
 
 ## Creating Offers
 
-Click on one of the **green slots** on the left to create/edit an offer.  Fill in details as desired.  Watch the **preview **pane on the left which shows exactly how the offer will appear to players.
+Click on one of the **green slots** on the left to create/edit an offer.  Fill in details as desired.  Watch the **preview** pane on the left which shows exactly how the offer will appear to players.
 
 You can ignore the **Preset** and **Category** pulldown menus for now, or refer to _Presets _section below.
 
