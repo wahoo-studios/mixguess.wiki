@@ -1,12 +1,14 @@
-## **Settings Location**
-<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/N7Nx8KX.png" width="" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/eVjGsFA.png" width="" height="28">
-
 ## **Channel Currency**
 **If you use a channel currency**, you have the option of awarding it to the winners of each MixGuess round. This works by having the MixGuess chatbot pass a chat command to your existing chatbot which then awards the currency.
 
 For this feature to work your existing chatbot must support a command to award currency, such as "!add playerName 100"
 
 The following controls will allow you to customize the award.
+
+## **Settings Location**
+<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/N7Nx8KX.png" width="" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/eVjGsFA.png" width="" height="28"><br>
+
+Note: The Channel Currency settings can only be accessed by a player with "Edit Settings" permissions.
 
 ## **Award Channel Currency** <br>
 ![](https://i.imgur.com/wt0ZXLK.png)
