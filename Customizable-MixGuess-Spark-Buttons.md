@@ -80,12 +80,19 @@ Keywords can be used to fill in specific information automatically. Keywords rep
 
 [player] just pressed the dance party button. That's [presscount] of the [needcount] presses we need before this place gets lit!
 
+#### Alternate Keyword Identifier
+When using a keyword in a chat message you can use $ before the keyword instead of surrounding it with [].
+
+Example:
+
+$player spent $sparks sparks!
+
 ### **Sending Multiple Chat Commands**
 It is possible to enter multiple chat commands by separating them with semicolons.
 
 Example:
 
-!add points [player];!so [player];/whisper [player] Thanks for all the sparks!
+[player] just spent [sparks] sparks on a shiny new button;/whisper [player] Thanks for all the sparks!
 
 ## **Button Cooldown Settings**
 ![](https://i.imgur.com/qssYgQq.png)<br>
