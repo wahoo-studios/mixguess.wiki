@@ -33,7 +33,7 @@ If the streamer will be managing the guessing game, with no mod help, we recomme
 
 Click on one of the **green slots** on the left to create/edit an offer.  Fill in details as desired.  Watch the **preview** pane on the left which shows exactly how the offer will appear to players.
 
-You can ignore the **Preset** and **Category** pulldown menus for now, or refer to _Presets _section below.
+You can ignore the **Preset** and **Category** pulldown menus for now, or refer to _Presets_ section below.
 
 **Lock Timer** determines how long players have to guess on an offer before it locks.  It’s usually a good idea to put in a time here, e.g. 45 seconds, depending on the event (see details below).
 
