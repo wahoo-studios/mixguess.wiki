@@ -1,5 +1,5 @@
 ## **Channel Currency**
-**If you use a channel currency**, you have the option of awarding it to the winners of each MixGuess round. This works by having the MixGuess chatbot pass a chat command to your existing chatbot which then awards the currency.
+**If you use a channel currency**, you have the option of awarding it to the winners of each MixGuess round. This works by having the MixGuess chatbot pass a chat command to your existing chatbot to award the currency.
 
 For this feature to work your existing chatbot must support a command to award currency, such as "!add playerName 100"
 
