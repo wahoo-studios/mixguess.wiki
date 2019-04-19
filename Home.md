@@ -15,7 +15,8 @@ MixGuess can be
 
 MixGuess is a **MixPlay** experience, so it can't run at the same time as other MixPlay interactives (like soundboards).  This is a current limitation of Mixer. MixGuess has a simple [Spark Board](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) built in so you can still offer spark dumps and other viewer-initiated actions while running it.
 
-This wiki provides detailed information on the many features and capabilities of MixGuess.
+This wiki provides detailed information on the many features and capabilities of MixGuess. <br>
+You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixguess/search?type=Wikis)
 
 **[How To Play (Stream Viewers)](https://github.com/wahoo-studios/mixguess/wiki/How-to-Play-(for-Viewers))**<br>
 **[MixGuess Quick Start (Fortnite)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Quick-Start-(Fortnite))**<br>
