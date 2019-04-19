@@ -1,22 +1,19 @@
+The autofeed system allows MixGuess to **automatically create and manage** offers for supported games. 
+
+**Supported Games:**
+Fortnite
+
 ## **Settings Location**
-<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/ohiFxUZ.png" width="" height="28"> 
-<br>
+<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/ohiFxUZ.png" width="" height="28"> <br>
 
-Autofeed allows MixGuess to **automatically generate** offers for games like Fortnite. 
+Note: The Autofeed settings can only be accessed using the MixGuess Control Panel. They can't be accessed using the controls on Mixer.
 
-## **Allow Autofeed** <br>
+## **Allow Autofeed**
 ![](https://i.imgur.com/84hGxDO.png) <br>
-This option changes the game from automatic to manual.
-<br>
-<br>
+When this option is set to "On", the game will automatically create an manage offers while you are playing a supported game. The autofeed system will look at the game listed in your Mixer channel description when checking to see if your game is supported.
 
-## **Autofeed Accuracy Info** <br>
+## **Autofeed Accuracy Info**
 ![](https://i.imgur.com/3JZxH4z.png) <br>
-Autofeed is not perfect and it has occasional problems with accuracy. If you see weird stuff going on in MixGuess you can check to see if there are accuracy problems. At times, these problems can resolve themselves over time. 
-<br>
-<br>
+Autofeed is not perfect and it has occasional problems with accuracy. 
 
-
-## **Test AutoFeed** <br>
-![](https://i.imgur.com/kxtmFIR.png) <br>
-The tooltip says "toggles the indicated value". I'm not sure that that means.
+Pressing this button will show you a screen with some information about how well the autofeed system is seeing your screen. If you are having problems with MixGuess automated offers performing strangely, you may be able to find some clues here.
