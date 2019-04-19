@@ -108,7 +108,7 @@ A keyword used in an offer description will automatically be filled in when disp
 
 **[time]** - the time before this offer will be resolved (e.g. Will Bob get a kill in [time]?)
 
-[Future feature:  You can also add your own keywords in _Settings -> Edit Keywords_ and then use those in your own descriptions.]
+You can also add your own keywords in _Settings -> Edit Keywords_ and then use those in your own descriptions. See [this page](https://github.com/wahoo-studios/mixguess/wiki/Keywords) for more on keywords.
 
 
 ## Presets
