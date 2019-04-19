@@ -1,10 +1,7 @@
 This menu allows you to configure the many settings of the MixGuess chatbot.
 
 ## **Settings Location**
-The Chat Bot Settings can be found by clicking on the _Settings_ button. <br>
-![](https://i.imgur.com/n3ySbZx.png) <br>
-Then press the _Chat Bot Settings_ button.<br>
-![](https://i.imgur.com/N7Nx8KX.png)<br>
+<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/N7Nx8KX.png" width="" height="28">
 
 Note: The Channel Currency settings can only be accessed by a player with "Edit Settings" permissions.
 
