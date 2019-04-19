@@ -1,79 +1,62 @@
+This menu allows you to configure the many settings of the MixGuess chatbot.
+
 ## **Settings Location**
-
+The Chat Bot Settings can be found by clicking on the _Settings_ button. <br>
 ![](https://i.imgur.com/n3ySbZx.png) <br>
-The Chat Bot Settings can be found by clicking on the _Settings_ button. 
-<br>
-<br>
-
+Then press the _Chat Bot Settings_ button.<br>
 ![](https://i.imgur.com/N7Nx8KX.png)<br>
-Then press the _Chat Bot Settings_ button.
-<br>
-<br>
 
-## **Enable Bot**<br>
+Note: The Channel Currency settings can only be accessed by a player with "Edit Settings" permissions.
+
+## **Enable Bot**
 ![](https://i.imgur.com/vGnMOST.png) <br>
-Turn on _Enable Bot_ to enable ChatBot that can report MixGuess activity with chat messages.
-<br>
-<br>
+Turn on "Enable Bot" to enable ChatBot. It is highly recommended you leave the bot enabled. Individual setting and notifications can be configured, as explained below.
 
-## **Round Start** <br>
+## **Chat Bot Icon**
+This entry allows you to specify an icon that will appear before messages from the bot in chat. You can use any Unicode character as the icon. You can find some fun ones to copy and paste at [emojipedia](https://emojipedia.org/)
+
+## **Round Start**
 ![](https://i.imgur.com/zt2PvMA.png) <br>
-Turn _Round Start_ on to put a message in chat at the begining of each round.
-<br>
-<br>
+Set "Round Start" to "On" if you would like a notification in your chat at the start of each round.
 
-## **New Offer** <br>
-![](https://i.imgur.com/znD1vXS.png) <br>
-Trun on _New Offer_ to put a mesage in chat each time a new offer is created.
-<br>
-<br>
-
-## **[Channel Currency Support](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support)** <br>
-![](https://i.imgur.com/eVjGsFA.png)<br>
-(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support) above for detailed information.)<br>
-<br>
-<br>
-
-
-## **Chat Bot Icon** <br>
-Any Unicode character can be used as a chatbot icon. Just past the code for that character in this field. <br>
-
-![](https://i.imgur.com/rNTv93g.png) <br>
-Learn more about Unicode characters at this [link](https://en.wikipedia.org/wiki/List_of_Unicode_characters). <br>
-
-## **Round End** <br>
+## **Round End**
 ![](https://i.imgur.com/8yQncYU.png) <br>
-Send a chat message at the end of each round and call out the round winners in chat.
-<br>
-<br>
+Set "Round End" to "On" if you would like to see a message in the chat celebrating the winners of each round.
 
-## **Resolved Offers** <br>
+## **New Offer**
+![](https://i.imgur.com/znD1vXS.png) <br>
+If "New Offer" is set to "On" the chatbot will send a message in the chat about each offer as it is created.
+
+## **Resolved Offers**
 ![](https://i.imgur.com/8WjfYTE.png)<br>
-Pose a message in chat everry time and offer is resolved. It will include the reason for the resolution, if one has been entered by the modertator. 
-<br>
-<br>
+Set "Resolved Offers" to "On" if you would like to see a message in the chat each time an offer is resolved. This message will show the offer, how it was resolved, and the reason why it was resolved (in the event a reason is given).
 
-## **Occasionally Explain**<br>
+## **Channel Currency Support** <br>
+![](https://i.imgur.com/eVjGsFA.png)<br>
+Pressing this button opens a menu allowing you to control settings for giving winners channel currency. For details click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support)
+
+## **Occasionally Explain**
 ![](https://i.imgur.com/30XNAfv.png) <br>
-When this option is on messages appear in chat at set intervals. These messages can inform new viewers about MixGuess. 
-<br>
-<br>
+If "Occasionally Explain" is set to "On" the chatbot will periodically post a message into chat explaining MixGuess. This is the same message shown in chat if a player used the command !mixguess.
 
-## **Chat Bot Reminder Time** <br>
+You can customize the frequency and content of the message using the controls described below.
+
+## **Chat Bot Reminder Time**
 ![](https://i.imgur.com/a5hT0Ma.png) <br>
-Set the time in between the chat bot reminder messages.
-<br>
-<br>
+This control allows you to set the time in between the automatic chatbot reminder messages. The timer interval will automatically reset to this value when a player uses the !mixguess chat command.
 
-## **Chat Bot Reminder Text Part 1** <br>
+## **Chat Bot Reminder Text Part 1**
 ![](https://i.imgur.com/QzyU1l8.png) <br>
-The first part of the rminder message goes here.
-<br>
-<br>
+You can change the text of the first half of the reminder message here.
 
-## **Chat Bot Reminder Text Part 2** <br>
+**The default text for this message is:**<br>
+"This channel features an interactive guessing game. Use the buttons on the left of the stream (or below it on mobile) to make guesses and earn [CREDITS]."
+
+## **Chat Bot Reminder Text Part 2**
 ![](https://i.imgur.com/T2shSYb.png) <br>
-If you would like to send a longer message, put the second half here.
-<br>
-<br>
+You can change the text of the second half of the reminder message here. If you do not wish to have a second half to the message simply delete this text.
+
+**The default text for this message is:**<br>
+"If you don't see the MixGuess game buttons you may need to turn on MixPlay. Use the button under the video on PC/Web and Xbox or at the bottom of the screen on mobile."
+
 
