@@ -76,9 +76,16 @@ Keywords can be used to fill in specific information automatically. Keywords rep
 
 **Examples:**
 
-*[icon]* *[player]* just proved they are fantastic by spending *[sparks]* sparks!
+[icon] [player] just proved they are fantastic by spending [sparks] sparks!
 
-*[player]* just pressed the dance party button. That's *[presscount]* of the *[needcount]* presses we need before this place gets lit!
+[player] just pressed the dance party button. That's [presscount] of the [needcount] presses we need before this place gets lit!
+
+### **Sending Multiple Chat Commands**
+It is possible to enter multiple chat commands by separating them with semicolons.
+
+Example:
+
+!add points [player];!so [player];/whisper [player] Thanks for all the sparks!
 
 ## **Button Cooldown Settings**
 ![](https://i.imgur.com/qssYgQq.png)<br>
@@ -119,13 +126,13 @@ If you have set Whisper Command to "On" you will need to have the name of the ch
 
 ### **Press Count**
 ![](https://i.imgur.com/CAWlr9r.png)<br>
-This entry lets you specify how many times players need to press the button before the Button Command String (explained below) will be fired. The button chat message and effects will still happen on each button press.
+This entry lets you specify how many times players need to press the button before the button is activated and the button command string (explained below) will be sent. The button chat message and effects will still happen on each button press.
 
 NOTE:  It's a good idea to include the keywords [presscount] and [needcount] in your button's chat message output so users know what's going on.  For instance:  "[presscount] out of [needcount] button presses needed to ROCK!".  You may also want to tell them in the tooltip or button label that this is a button that requires multiple presses to take full effect. 
 
 ### **Button Command Delay**
 ![](https://i.imgur.com/oEoLfUV.png) <br>
-An optional delay, in seconds, can be added from the time that the button is activated to when the command string is sent.
+An optional delay, in seconds, can be added from the time that the button is activated to when the button command string is sent.
 
 ### **Button Command String**
 ![](https://i.imgur.com/c6DUAJ5.png) <br>
