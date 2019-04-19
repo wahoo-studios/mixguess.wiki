@@ -52,25 +52,25 @@ The chat message preview allows you to see exactly what MixGuess will be sending
 Check to make sure the chatbot you are messaging allows commands to be whispered.
 
 **Mix It Up**<br>
-Settings->Chat->Allow commands to be whispered should be set to on
+*Settings->Chat->Allow* commands to be whispered should be set to on
 
 ### Multiple winners tied for first place, but only one of them got the channel currency reward
 Make sure the chat command isn't limited by a cooldown.
 
 **Mix It Up**<br>
-Commands->Edit Command->Usage Requirements->Cooldown->Cooldown (seconds) should be set to 0
+*Commands->Edit Command->Usage Requirements->Cooldown->Cooldown (seconds)* should be set to 0
 
 ### The add currency command works when I try it but not when MixGuess uses it
 
-Is the chatbot enabled? Make sure "Enable Bot" is set to "On" in Settings->Chat Bot Settings
+Is the chatbot enabled? Make sure "Enable Bot" is set to "On" in MixGuess: *Settings->Chat Bot Settings*
 
 Does the command require user permissions the MixGuess chat bot account doesn't have?
 
 **Mix It Up**<br>
-Commands->Edit Command->Usage Requirements->User Role->Permissions (change either the command permissions or the bot account's user role on Mixer)
+*Commands->Edit Command->Usage Requirements->User Role->Permission*s (change either the command permissions or the bot account's user role on Mixer)
 
 Are you sending messages from an account the bot is set to ignore?
 This may happen if you are using the same account for MixGuess and the channel currency bot. Ensure that your bot is able to receive commands from itself.
 
 **Mix It Up**<br>
-Settings->Chat->Ignore your bot account for commands should be set to off if you are using the same account.
+*Settings->Chat->Ignore your bot account for commands* should be set to off if you are using the same account.
