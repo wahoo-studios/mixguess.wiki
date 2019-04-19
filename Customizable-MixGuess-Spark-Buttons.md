@@ -1,165 +1,132 @@
-**Create your own customized spark buttons in MixGuess.**
+**Create your customized spark buttons in MixGuess.**
 
-## **Benefits of MixGuess spark buttons:**
-
+### **Benefits of MixGuess spark buttons:**
+* The **screen size** of your stream is not shrunk by a spark board.
 * **Mobile** and **console** versions are **automatically** generated without any extra effort
-* The **screen size** of your stream remains as **large** as possible.
 * Spark buttons can **affect and improve the MixGuess game**
 
 ## **Settings Location**
-
 ![](https://i.imgur.com/n3ySbZx.png) <br>
 Start by pressing the settings button. 
-<br>
-<br>
 
 ![](https://i.imgur.com/aFV9vn2.png) <br>
 Then press the **"Customize Spark Buttons"** button. 
-<br>
-<br>
-
-Note: You can press and **test** each button. You can see the impact of the button (e.g. output in chat), but sparks are not actually donated.
-
-
 
 ## **Edit, Add, Delete, and Hide**
-
 ![](https://i.imgur.com/DEgoboX.png) <br>
 Press the **"edit"** button to make changes. 
-<br>
-<br>
 
-## **Hide and Unhide**
+Press the test button below to the edit button to test any changes. Testing the button will let you see what it does without spending any sparks.
 
+## **Show In UI**
 ![](https://i.imgur.com/WrzJJ39.png) <br>
-Toggle the button on to allow the users to see the btton. Toggle to off to hide the button. To create a blank space where the button would appear you must change the dropdown menu to the right of this button, not just turn it off. (See _Create a Blank_ Space below.)
-<br>
-<br>
+This toggle determines if the button should appear in the Spark Action Menu. If Show In UI is set to "Off" the button will not be created.
 
-## **Button Press Effect**
+If you would like to have a blank space in place of the button you can do so by selecting "Space" from the dropdown in the upper right of the "Customize Button" menu. More info can be found under the _Create a Blank Space_ heading below.
+
+## **Create a Blank Space**
+![](https://i.imgur.com/9suocVM.png)<br>
+If you change the button type from "standard" to "space", a blank space will appear in the spark button layout.
+
+## **Spark Spend Effect**
 ![](https://i.imgur.com/XO9SX5N.png) <br>
-Turn on and off the spark effect that appears when the viewer presses the button.
-<br>
-<br>
+This toggle controls whether or not the button will play a spark spend effect when pressed. The size and length of the spark spend effect is determined by the spark cost of the button.
+
+The effect that will be turned on or off:
 
 ![](https://i.imgur.com/BiTz7YG.png) <br>
-This effect that will be turned on and off.
-<br>
-<br>
 
 ## **Button Icon**
-
 ![](https://i.imgur.com/fuQRDWD.png) <br>
-This icon shows up in the MixGuess leaderboard when a viewer presses the button during a round.  If a viewer wins a round with one of these icons in the leaderboard, that icon is carried into the long-term daily wins leaderboard.
+You can pick an icon that will appear next to a user's name in the leaderboard when they press the button. If the player wins the current round with an icon next to their name, the icon will be carried over with their name to the long-term leaderboard.
 
-This is designed so users can show off in MixGuess leaderboards that they've donated sparks to the channel.
+The icons give users a way to show off their support for the channel in MixGuess.
 
-Paste **any unicode character** in the text box. Learn more about Unicode characters at this [link](https://en.wikipedia.org/wiki/List_of_Unicode_characters).
-<br>
-<br>
+You can use **any unicode character** in the text box, including emoji. You can find some fun ones to copy and paste at [emojipedia](https://emojipedia.org/)
 
-## **Spark Cost** <br>
+Learn more about Unicode characters at this [link](https://en.wikipedia.org/wiki/List_of_Unicode_characters).
+
+## **Spark Cost** 
 ![](https://i.imgur.com/4ha0rvO.png)<br>
-Adjust the amount that is donated when a viewer presses the button.
-<br>
-<br>
+This entry allows you to define how many sparks the player needs to spend to use the button.
 
 ## **Button Label**
-
 ![](https://i.imgur.com/KHCY8S6.png) <br>
-You can adjust what is written on the button.<br>
-<br>
-<br>
+This is where you set the text appearing on the button.
 
 ## **Button Tooltip**
-
 ![](https://i.imgur.com/LisHyE7.png) <br>
-This is the text the viewer will see when they hover over the button with the mouse cursor. This is your chance to give a little more explanation. 
-<br>
-<br>
-
+This entry allows you to set the text the viewer will see when they hover over the button with the mouse cursor. You can use this to give the player more info about what the button does.
 
 ## **Chat Message**
-
 ![](https://i.imgur.com/7i9DjPa.png) <br>
-This is the message that will appear in chat when the user presses the donate button.
-<br>
-<br>
+This entry lets you specify a message to show in the chat every time a player presses the button.
 
-## **Using Keywords**
-
-Keywords can be used in the message to include variable information like the viewer's name. <br>
+### **Using Keywords**
+Keywords can be used to fill in specific information automatically. Keywords represent variable information such as the name of the player that pressed the button.
 
 **Keywords**
 - [icon] the button icon
 - [player] the viewer who pressed the button
 - [sparks] the spark cost of the button
-- [presscount] the number of times the button has been pressed, out of the number needed
-- [needcount] the number of presses needed to run the final chatbot command
-<br>
-<br>
+- [presscount] the number of times the button has been pressed before reaching the required press count
+- [needcount] the number of presses needed before running the button command string (required press count)
 
-**Example use of keywords:**<br>
-*[icon]* *[player]* spent *[sparks]* sparks to press the dance button for the *[presscount]*/*[needcount]* time.
-<br>
-<br>
+**Examples:**
 
-## **Create a Blank Space**<br>
-If you change the button type from "standard" to "space", a blank space will appear in the spark button layout.<br>
-![](https://i.imgur.com/9suocVM.png)
+*[icon]* *[player]* just proved they are fantastic by spending *[sparks]* sparks!
 
-## **Button Cooldown**<br>
-A cooldown keeps the viewers from rapidly pressing the same button over and over. This is where you can adjust these settings. <br>
-![](https://i.imgur.com/qssYgQq.png)
+*[player]* just pressed the dance party button. That's *[presscount]* of the *[needcount]* presses we need before this place gets lit!
 
-**Cooldown with Group**
-If this switch is on, the button cools down with a group of other buttons.  This cooldown period applies to all viewers. If one viewer presses the button, no one can press it again during the cooldown period.<br>
-![](https://i.imgur.com/qssYgQq.png)
-
-**Button Cooldown Value**<br>
-This is a global cooldown for all users for this button.<br>
-![](https://i.imgur.com/GTKfDVE.png)
-
-**Individual User Cooldown Value**<br>
-This cooldown only applies to individual users, i.e. to keep individual users from pressing the button too frequently. <br>
-![](https://i.imgur.com/CibWzW3.png)
+## **Button Cooldown Settings**
+![](https://i.imgur.com/qssYgQq.png)<br>
+A cooldown specifies how often a button can be triggered.  All cooldown durations are listed as the number of seconds from when the button is pressed to when it can be pressed again.
 
 **Which Cooldown is Used?**
-These cooldown values can overlap, and if any is still active, the button is disabled.  For instance, if the global cooldown has ended, but an individual user's cooldown is still active, then that user will have to wait to use the button again.
+As you will see, each button can have multiple cooldown values. If there is any question about how long a button will be in cooldown remember that the longest living cooldown always takes priority.
+
+### **Button Cooldown Value**
+![](https://i.imgur.com/GTKfDVE.png)<br>
+This is how long the button will be on cooldown for *everyone* after anyone presses it.
+
+### **Individual User Cooldown Value**
+![](https://i.imgur.com/CibWzW3.png)<br>
+This is how long the button will be on cooldown *only* for the user that pressed the button. Individual cooldown won't do anything unless it is longer than any other cooldown values on the button.
+
+### **Cooldown with Group**
+![](https://i.imgur.com/qssYgQq.png)<br>
+All buttons with "Cooldown With Group" set to "On" will begin to cooldown for _everyone_  when anyone presses any of the buttons opting into the group.
+
+#### **Cooldown Group Value**
+This is how long all buttons using the group cooldown will be on cooldown after someone pressed one of them. The entry only appears in the Edit Button Cooldown menu when "Cooldown With Group" is set to "On."
 
 ## **Button Commands**
+![](https://i.imgur.com/ncfXXhL.png)<br>
+Button commands can be used to trigger events through your existing bot, such as Mix It Up.
 
-Here you can edit details about sending a command to a bot (e.g. to Mix It Up) <br>
-![](https://i.imgur.com/ncfXXhL.png)
-
-
-**Whisper Command**<br>
+### **Whisper Command**
 ![](https://i.imgur.com/De5glx2.png)<br>
 
-Switch this on if you want the command to be whispered.
+Switch this on if you want the command to be whispered instead of showing up in chat. You will need to have a whisper target (see the next section) for this to work.
 
-NOTE: Mix It Up won't listen to whispered commands by default - you have to turn this on in Mix It Up settings.  See [this page](https://github.com/wahoo-studios/mixguess/wiki/Mix-It-Up-with-MixGuess) for more info about Mix It Up.
+NOTE: Mix It Up won't listen to whispered commands by default - you have to turn this on in Mix It Up settings.  See [this page](https://github.com/wahoo-studios/mixguess/wiki/Mix-It-Up-with-MixGuess) for more info about using MixGuess with Mix It Up.
 
-**Target Chat Bot**
-
+### **Target Chat Bot**
 ![](https://i.imgur.com/r0PMlSN.png) <br>
-The command message will be sent to this user.
+If you have set Whisper Command to "On" you will need to have the name of the chatbot to whisper the command to here. MixGuess will make its best attempt to pick the correct target automatically, but you can type in a different name if needed.
 
-**Press Count**
-
+### **Press Count**
 ![](https://i.imgur.com/CAWlr9r.png)<br>
-You can require more than one button press before the command is sent.  Each time the button is pressed, the other messaging and effects for the button will still happen, but 'this' command will not be sent until the required count is reached.
+This entry lets you specify how many times players need to press the button before the Button Command String (explained below) will be fired. The button chat message and effects will still happen on each button press.
 
-NOTE:  It's a good idea to include the keywords [presscount] and [needcount] in your button's chat message output so users know what's going on.  For instance:  "[player] pressed this for the [presscount]/[needcount] time".  You may also want to warn them in the tooltip or button label that this is a button that requires multiple presses to take full effect. 
+NOTE:  It's a good idea to include the keywords [presscount] and [needcount] in your button's chat message output so users know what's going on.  For instance:  "[presscount] out of [needcount] button presses needed to ROCK!".  You may also want to tell them in the tooltip or button label that this is a button that requires multiple presses to take full effect. 
 
-**Button Command Delay**
-
+### **Button Command Delay**
 ![](https://i.imgur.com/oEoLfUV.png) <br>
-An optional delay, in seconds, can be added from the time that the button is pressed to when the command string is sent.
+An optional delay, in seconds, can be added from the time that the button is activated to when the command string is sent.
 
-**Button Command String**
-
+### **Button Command String**
 ![](https://i.imgur.com/c6DUAJ5.png) <br>
-This is the command sent when the button is pressed.
+This is the command sent when the button is activated.
 
-Note that the MixGuess chat bot must be enabled for the command to be sent. The text above this field displays the current chat bot state.
+Note: The MixGuess chatbot must be enabled for the command to be sent. The text above this field displays the current chatbot state.
