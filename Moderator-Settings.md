@@ -1,73 +1,52 @@
+The settings menu contains a large number of buttons and controls that allow you to customize the MixGuess experience.  Which controls you can see on this menu will depend on the permissions you've been given.
+
 ## **Settings Button**
-<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28">
-<br>
-<br>
+<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <br>
+You access the settings menu by pressing the settings button in the UI
 
 ## **Mod View**
+![](https://i.imgur.com/qsYylLp.png)<br>
+This control toggles your view of the moderator interface. When the toggle is on you will have access to your allowed moderator features. When off your view will match that of a player without mod permissions with the exception of the toggle to re-enable your mod view. 
 
-Turn the moderator interface on and off. When it is on, you will have access to the moderator features. When it is off, you will see what all the viewers see. However, mocerators will still see the option to turn on the moderator view that will never bee seen by viewers. <br>
-![](https://i.imgur.com/qsYylLp.png)
-<br>
-<br>
-
-## **[Show/Hide UI](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI)**
-
-Turn on and off various pieces of the UI. This button will take you to a view where you can drag UI elements into position. <br>
+## **Show/Hide UI**
 ![](https://i.imgur.com/xduFi96.png) <br>
-(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) above for detailed information.)
-<br>
-<br>
+Pressing this button will open a menu that allows you to show and hide various pieces of the UI.  Click on the this [link](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) for detailed information.
 
 ### **Participant UI**
+![](https://i.imgur.com/eCKINFF.png)<br>
+This toggle allows you to show and hide the UI for non-mod users. A notification will appear on the screen for all mods, letting them know when the UI is hidden.
 
-Turn the UI temporarily off and on for all viewers. However, this does not stop any timers or bets that are currently active. It simply hides the UI from the viewers so they can't see it or interact. <br>
-![](https://i.imgur.com/eCKINFF.png)
-<br>
-<br>
-
-### **[Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)**<br>
-Control what the MixGuess chat bot says in chat. <br>
+### **Chat Bot Settings**<br>
 ![](https://i.imgur.com/N7Nx8KX.png)<br>
-(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings) above for detailed information.) 
-<br>
-<br>
+This button opens a menu where you can adjust the MixGuess chatbot settings.  Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings) for more information.
 
 ### **Feedback**
-
-Send an email to the MixGuess developers. We welcome any helpful information. <br>
-![](https://i.imgur.com/SgOlSCi.png)
-<br>
-<br>
+![](https://i.imgur.com/SgOlSCi.png) <br>
+Pressing this button will open a web page where you can send feedback to the MixGuess developers.
 
 ### **Audio**
+![](https://i.imgur.com/quLfddq.png)<br>
+Players can use this toggle to turn sound effects for MixGuess on/off in thier browser or app. 
 
-The _Audio_ button is available for both moderators and individual viewers. This will turn sound effects for MixGuess on and off for you (not for all viewers). <br>
-![](https://i.imgur.com/quLfddq.png)
-<br>
-<br>
-
-### **[Customize UI](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI)**
-
-The _Customize UI_ option is available for both moderators and individual viewers. Move many UI elements around into the spot you like. This will help avoid covering important information in the stream when the UI is on. <br>
+### **Customize UI**
 ![](https://i.imgur.com/919Cuxj.png) <br>
-_(Click ont he [link](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI) above for detailed information)_ 
-<br>
-<br>
+Pressing the Customize UI button will open a menu allowing a player to change the position of specific UI elements.
 
-### **[Keyword](https://github.com/wahoo-studios/mixguess/wiki/Key-Words)**
+Mod with "Edit Settings" permissions can adjust specific elements (indicated in green in the UI) that will update the position of the matching UI for all players.
 
-When creating offers use keywords. These keywords are automatically replaced with the word you pick.
-When you load preset offers they may include keywords that will be replaced with customized words for your stream.
-Example: When the key word "streamer" is used in the offer it is replaced by the streamer's name. <br>
+Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI) for more information.
+
+### **Keyword**
 ![](https://i.imgur.com/LYgmMqi.png)<br>
-_(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) above for detailed information)_ 
-<br>
-<br>
+Keywords are special words you can use in offer descriptions and chat text. The game will automatically replace any keywords it finds with the correct text.
 
-### **[Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)**
+Pressing the "Keywords" button will open a menu where you can modify the existing keyword or add your own.
 
-Completely customize all of the MixGuess spark buttons. <br>
+Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) for more information about keywords.
+
+### **Customize Spark Buttons**
 ![](https://i.imgur.com/aFV9vn2.png) <br>
-_(Click on the [link](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) of above for detailed information.)_
-<br>
-<br>
+
+Pressing the "Customize Spark Buttons" will open a menu where you can customize the MixGuess spark buttons appearing in the Spark Actions menu.
+
+Click [here](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) for more detail on editing spark buttons.
