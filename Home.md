@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-MixGuess is in **BETA**.  Some features are experimental or incomplete.
+MixGuess is in <b>BETA</b>.  Some features are experimental or incomplete.
 </p>
 
 **MixGuess** is a guessing game played by viewers while a streamer plays **any game** or streams **any content**.
