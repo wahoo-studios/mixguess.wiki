@@ -6,15 +6,19 @@
 * Spark buttons can **affect and improve the MixGuess game**
 
 ## **Settings Location**
+A player must have "Edit Settings" permissions to access the "Customize Spark Buttons Menu."
+
 ![](https://i.imgur.com/n3ySbZx.png) <br>
 Start by pressing the settings button. 
 
 ![](https://i.imgur.com/aFV9vn2.png) <br>
 Then press the **"Customize Spark Buttons"** button. 
 
-## **Edit, Add, Delete, and Hide**
+## **Customize Spark Buttons**
+This menu allows you to customize and test the 15 buttons appearing in the Spark Actions menu.
+
 ![](https://i.imgur.com/DEgoboX.png) <br>
-Press the **"edit"** button to make changes. 
+Press the **"edit"** button to make changes to a button. 
 
 Press the test button below to the edit button to test any changes. Testing the button will let you see what it does without spending any sparks.
 
