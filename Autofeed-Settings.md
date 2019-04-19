@@ -1,12 +1,12 @@
 The autofeed system allows MixGuess to **automatically create and manage** offers for supported games. 
 
 **Supported Games:**
-Fortnite
+* Fortnite
 
 ## **Settings Location**
 <img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/ohiFxUZ.png" width="" height="28"> <br>
 
-Note: The Autofeed settings can only be accessed using the MixGuess Control Panel. They can't be accessed using the controls on Mixer.
+Note: The Autofeed settings can only be accessed while using the MixGuess Control Panel installed on the streamer's computer. You can't access them using the controls on your Mixer channel.
 
 ## **Allow Autofeed**
 ![](https://i.imgur.com/84hGxDO.png) <br>
