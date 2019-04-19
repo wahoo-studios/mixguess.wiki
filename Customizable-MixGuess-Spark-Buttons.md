@@ -22,11 +22,11 @@ Press the test button below to the edit button to test any changes. Testing the 
 ![](https://i.imgur.com/WrzJJ39.png) <br>
 This toggle determines if the button should appear in the Spark Action Menu. If Show In UI is set to "Off" the button will not be created.
 
-If you would like to have a blank space in place of the button you can do so by selecting "Space" from the dropdown in the upper right of the "Customize Button" menu. More info can be found under the _Create a Blank Space_ heading below.
+If you would like to have a blank space in place of the button you can do so by selecting "Space" from the dropdown in the upper right of the "Customize Button" menu. 
 
-## **Create a Blank Space**
+## **Select Button Type**
 ![](https://i.imgur.com/9suocVM.png)<br>
-If you change the button type from "standard" to "space", a blank space will appear in the spark button layout.
+This dropdown will allow you to select a "type" of button to appear in the space when it is shown. As mentioned above, one option is "Space" which will allow you to create a blank space in the menu.
 
 ## **Spark Spend Effect**
 ![](https://i.imgur.com/XO9SX5N.png) <br>
