@@ -6,13 +6,11 @@
 * Spark buttons can **affect and improve the MixGuess game**
 
 ## **Settings Location**
-A player must have "Edit Settings" permissions to access the "Customize Spark Buttons Menu."
-
+Start by pressing the settings button. <br>
 ![](https://i.imgur.com/n3ySbZx.png) <br>
-Start by pressing the settings button. 
-
+Then press the **"Customize Spark Buttons"** button. <br>
 ![](https://i.imgur.com/aFV9vn2.png) <br>
-Then press the **"Customize Spark Buttons"** button. 
+Note: The Channel Currency settings can only be accessed by a player with "Edit Settings" permissions.
 
 ## **Customize Spark Buttons**
 This menu allows you to customize and test the 15 buttons appearing in the Spark Actions menu.
