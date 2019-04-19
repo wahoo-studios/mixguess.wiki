@@ -258,7 +258,7 @@ Scores in the leaderboard reflect unused stars _plus_ any stars currently riding
 
 
 
-*   Will streamer get another kill before dying
+*   Will streamer get another kill before dying?
 *   Will streamer die before the end of this fight?
 *   Will streamer reach X position before dying?
 *   Will an on-screen number reach X?  (kills, power, rank, materials, etc.)
