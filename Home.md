@@ -13,7 +13,7 @@ Players make guesses about events in the stream ("Will UltraBob win this match?"
 MixGuess can be
 [automated](https://github.com/wahoo-studios/mixguess/wiki/Hosting-Guide-(Automated-Fortnite)) when used with supported games, in which case the game automatically creates and resolves offers,  or it can be [moderated](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated)) with the streamer and/or players approved by the streamer generating and resolving the offers. Moderated gameplay works with any game or content.
 
-MixGuess is a **MixPlay** experience, so it can't run at the same time as other MixPlay interactives (like soundboards).  This is a current limitation of Mixer. MixGuess a simple [Spark Board](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) built in so you can still offer spark dumps and other viewer-initiated actions.
+MixGuess is a **MixPlay** experience, so it can't run at the same time as other MixPlay interactives (like soundboards).  This is a current limitation of Mixer. MixGuess has a simple [Spark Board](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) built in so you can still offer spark dumps and other viewer-initiated actions while running it.
 
 This wiki provides detailed information on the many features and capabilities of MixGuess.
 
