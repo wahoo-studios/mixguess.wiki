@@ -16,7 +16,7 @@
 
 ## Leaderboards
 
-* The leaderboard score includes how many **stars** you have _and_ how many stars you have **invested** in guesses.
+* The leaderboard score is a combination of how many **stars** you have _and_ how many stars you have **invested** in guesses.
 
 * The **winner** of each round gets a point in the **Daily Wins** leaderboard.
 
