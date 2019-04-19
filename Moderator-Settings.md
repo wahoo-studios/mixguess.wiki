@@ -1,8 +1,10 @@
 The settings menu contains a large number of buttons and controls that allow you to customize the MixGuess experience.  Which controls you can see on this menu will depend on the permissions you've been given.
 
+See the [Setting Permissons](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions) page for information on permissions.
+
 ## **Settings Button**
 <img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <br>
-You access the settings menu by pressing the settings button in the UI
+You access the settings menu by pressing the settings button in the UI. All players can access a version of the settings menu.
 
 ## **Mod View**
 ![](https://i.imgur.com/qsYylLp.png)<br>
