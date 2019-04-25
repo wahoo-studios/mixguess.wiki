@@ -72,7 +72,7 @@ Now when a player presses the button the Bot will send a chat command "!addpoint
 
 Seeing the "!addpoints" command in chat every time a player presses a button can add a lot of clutter to chat though. Setting the bot to whisper the command fixes this.
 
-### To Whisper the Button Command
+### Whispering the Button Command
 Open the Edit Button Command Menu and set "Whisper Button Command" to On.
 _Settings->Customize Spark Buttons->Edit->Button Commands_
 
