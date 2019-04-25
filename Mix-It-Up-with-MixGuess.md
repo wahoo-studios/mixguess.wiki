@@ -32,7 +32,7 @@ Close the Customize Command window.
 
 Once we have a command set up, we need to make sure some other settings in Mix It Up are configured correctly.
 
-If you are using the same account for the Mix It Up bot and the MixGuess bot, sure Mix It Up can't be set to ignore commands from the bot account. 
+If you are using the same account for the Mix It Up bot and the MixGuess bot, make sure Mix It Up can't be set to ignore commands from the bot account. 
 
 Make sure this setting is off:
 
