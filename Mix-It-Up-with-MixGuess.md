@@ -80,8 +80,4 @@ This will tell the bot to whisper the command, but it needs to know who to whisp
 
 The button will now whisper the command each time the button is pressed!
 
-## Advanced Tips and Tricks
-
-## Troubleshooting
-
 
