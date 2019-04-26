@@ -28,7 +28,7 @@ You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixgue
 * Mod View
 * Audio
 * [Show/Hide UI](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI)
-* [Customize UI (participants)](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI)
+* [Move UI](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI)
 * Participant UI
 * [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Keywords)
 * [Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)
