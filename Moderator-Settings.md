@@ -30,9 +30,9 @@ Pressing this button will open a web page where you can send feedback to the Mix
 ![](https://i.imgur.com/quLfddq.png)<br>
 Players can use this toggle to turn sound effects for MixGuess on/off in thier browser or app. 
 
-### **Customize UI**
-![](https://i.imgur.com/919Cuxj.png) <br>
-Pressing the Customize UI button will open a menu allowing a player to change the position of specific UI elements.
+### **Move UI**
+![](https://i.imgur.com/UIuZmA6.png) <br>
+Pressing the Move UI button will open a menu allowing a player to change the position of specific UI elements.
 
 Mod with "Edit Settings" permissions can adjust specific elements (indicated in green in the UI) that will update the position of the matching UI for all players.
 
