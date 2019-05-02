@@ -6,15 +6,15 @@ Note: Permissions can be given to someone who isn't a moderator but this only la
 [How to give permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions)
 
 ## Affecting All Viewers
-* Create offers
-* Edit offers
-* Unlock offers
-* Resolve offers
-* End and begin rounds
-* Give stars to all players
+* [Create offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
+* [Edit offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
+* [Unlock offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
+* [Resolve offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
+* [End and begin rounds](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
+* [Five Stars to all players](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
 
 ## Affecting Moderator Only
-* Show and hide the moderator UI
-* Show, hide and move the Give Stars panel
-* Show, hide and move the Stats panel
-* Show, hide and move the Round Controls
+* [Show and hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) the moderator UI
+* [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and [move](https://github.com/wahoo-studios/mixguess/wiki/Move-UI) the Give Stars panel
+* [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and [move](https://github.com/wahoo-studios/mixguess/wiki/Move-UI) the Stats panel
+* [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and [move](https://github.com/wahoo-studios/mixguess/wiki/Move-UI) the Round Controls
