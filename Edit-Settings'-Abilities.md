@@ -1,8 +1,9 @@
 # Edit Settings' Abilities
 
-When the owner turns on **Edit Settings** for a moderator the following abilities are activated:
+When the owner turns on **Edit Settings** for a moderator the following abilities are activated:<br>
+Note: Permissions can be given to someone who isn't a moderator but this only lasts for one session.
 
-_Note: Permissions can be given to someone who isn't a moderator but this only lasts for one session._
+[How to give permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions)
 
 ## Affecting All Viewers
 * [Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)
