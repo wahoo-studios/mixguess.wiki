@@ -5,21 +5,21 @@ When the owner turns on **Edit Settings** for a moderator the following abilitie
 _Note: Permissions can be given to someone who isn't a moderator but this only lasts for one session._
 
 ## Affecting All Viewers
-* Customize Spark buttons
-* Edit Chat Bot Settings
-* Move the starting point for the Stars effect
-* Turn on and off the participant UI
-* Move the leaderboard location
-* Give all users stars
+* [Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)
+* [Edit Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)
+* [Move](https://github.com/wahoo-studios/mixguess/wiki/Move-UI) the starting point for the Stars effect
+* [Turn on and off](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) the participant UI
+* [Move](https://github.com/wahoo-studios/mixguess/wiki/Move-UI) the leaderboard location
+* [Gift all users Stars](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
 * Clear leaderboard data
 
 ## Affecting Moderator Only
-* Show, hide and move the Stats display
-* Turn on and off the Moderator UI
-* Show, hide and move Give Stars panel
-* Show, hide and move the Round Controls
-* Show, hide and move the Action Log panel
-* Edit and save Keywords
+* [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and move the Stats display
+* [Turn on and off](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) off the Moderator UI
+* [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and move the Give Stars panel
+* [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and move the Round Controls
+* [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and move the Action Log panel
+* Edit and save [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Keywords)
 
 
 
