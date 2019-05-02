@@ -18,3 +18,13 @@ MixGuess will keep its current state, so when you reconnect, it will have the sa
 The hotkeys for this feature are:
 * ALT-C : Connect
 * ALT-D : Disconnect
+
+### Stream Deck plugin for remote connect/disconnect
+
+You can use your stream deck to disconnect and reconnect mixguess, if you want.  Download this file:
+
+https://wahoomixer.sfo2.digitaloceanspaces.com/mixguess/streamdeck/com.mixguess.streamdeckplugin.streamDeckPlugin
+
+and double-click it to install with the stream deck software.
+
+This will add a MixGuess category to the stream deck software, with connect and disconnect actions.
