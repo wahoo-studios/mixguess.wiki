@@ -21,7 +21,7 @@ The hotkeys for this feature are:
 
 ### Stream Deck plugin for remote connect/disconnect
 
-You can use your stream deck to disconnect and reconnect mixguess, if you want.  Download this file:
+If you use a stream deck, you can use it to disconnect and reconnect mixguess.  Download this file:
 
 https://wahoomixer.sfo2.digitaloceanspaces.com/mixguess/streamdeck/com.mixguess.streamdeckplugin.streamDeckPlugin
 
