@@ -15,8 +15,21 @@ MixGuess can be
 
 MixGuess is a **MixPlay** experience, so it can't run at the same time as other MixPlay interactives (like soundboards).  This is a current limitation of Mixer. MixGuess has a simple [Spark Board](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) built in so you can still offer spark dumps and other viewer-initiated actions while running it.
 
+## Videos 
+_**Note:** MixGuess is under development. **New features** may appear in MixGuess that **aren't shown in these videos**._ <br>
+
+<img src="https://i.imgur.com/ouMCbTy.png" width="" height="64"> <br>
+[What is MixGuess?](https://drive.google.com/a/wahoo.com/file/d/10uJj1R4_rcRhr_clx_HzdjcoJWe-JQPi/view?usp=sharing)
+
+<img src="https://i.imgur.com/nbtaiAy.png" width="" height="64"> <br>
+[How to moderate MixGuess (when my game isn't supported with automatic offers)?](https://drive.google.com/a/wahoo.com/file/d/1ITfJX3ODy-hq_yEDm6PmfN_cmRXjnbVs/view?usp=sharing)
+<br>
+
+## Search This Wiki 
 This wiki provides detailed information on the many features and capabilities of MixGuess. <br>
 You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixguess/search?type=Wikis)
+
+<br>
 
 **[How To Play (Stream Viewers)](https://github.com/wahoo-studios/mixguess/wiki/How-to-Play-(for-Viewers))**<br>
 **[MixGuess Quick Start (Fortnite)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Quick-Start-(Fortnite))**<br>
