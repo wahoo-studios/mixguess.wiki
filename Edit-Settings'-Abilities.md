@@ -1,4 +1,4 @@
-# Edit Settings Abilities
+# Edit Settings' Abilities
 
 When the owner turns on **Edit Settings** for a moderator the following abilities are activated:
 
