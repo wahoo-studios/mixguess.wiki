@@ -27,8 +27,10 @@ _**Note:** MixGuess is under development. **New features** may appear in MixGues
 (Non-automated offers)
 
 <br>
-## Search This Wiki 
+
+## Search This Wiki <br>
 This wiki provides detailed information on the many features and capabilities of MixGuess. <br>
+
 You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixguess/search?type=Wikis)
 
 <br>
