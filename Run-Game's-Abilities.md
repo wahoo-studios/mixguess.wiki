@@ -1,6 +1,6 @@
 # Run Game's Abilities
 
-When the host turns on **Run Game** for a moderator the following abilities are activated:<br>
+When the host turns on **Run Game** for a moderator, the following abilities are activated:<br>
 Note: Permissions can be given to someone who isn't a moderator but this only lasts for one session.
 
 [How to give permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions)
