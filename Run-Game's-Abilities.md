@@ -8,7 +8,7 @@ Note: Permissions can be given to someone who isn't a moderator but this only la
 ## Affecting All Viewers
 * [Create and manage offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated)#creatingoffers)
 * [End and begin rounds](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
-* [Gift Stars to all players](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
+* [Gift Stars to all players](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated)#giftingstars)
 * Edit and save [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Keywords)
 
 ## Affecting Moderator Only
