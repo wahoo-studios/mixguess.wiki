@@ -322,7 +322,7 @@ Leaderboard state:  “Dave is pulling ahead, guys… 1000 tickets and the next 
 
 [What are some less obvious things we can call their attention too? This will partly depend on what we display.]
 
-
+<a name="endingrounds"></a> 
 ## Ending Rounds
 
 Communicate clearly to the viewers ahead of time when and why you are going to end a round.
