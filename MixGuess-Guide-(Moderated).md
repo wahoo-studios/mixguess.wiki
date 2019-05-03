@@ -29,7 +29,7 @@ Moderators can run the entire experience and let the host focus on hosting/playi
 If the streamer will be managing the guessing game, with no mod help, we recommend starting with just a few simple offers and seeing what you can handle while you play.
 
 
-## Creating Offers
+## Creating Offers  <a name="creatingoffers"></a> 
 
 Click on one of the **green slots** on the left to create/edit an offer.  Fill in details as desired.  Watch the **preview** pane on the left which shows exactly how the offer will appear to players.
 
