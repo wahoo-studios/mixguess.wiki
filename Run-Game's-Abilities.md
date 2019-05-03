@@ -12,6 +12,7 @@ Note: Permissions can be given to someone who isn't a moderator but this only la
 * [Resolve offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
 * [End and begin rounds](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
 * [Five Stars to all players](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
+* Edit and save [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Keywords)
 
 ## Affecting Moderator Only
 * [Show and hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) the moderator UI
