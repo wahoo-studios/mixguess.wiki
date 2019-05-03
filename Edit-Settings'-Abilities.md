@@ -13,6 +13,7 @@ Note: Permissions can be given to someone who isn't a moderator but this only la
 * [Move](https://github.com/wahoo-studios/mixguess/wiki/Move-UI) the leaderboard location
 * [Gift all users Stars](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
 * Clear leaderboard data
+* Edit and save [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Keywords)
 
 ## Affecting Moderator Only
 * [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and move the Stats display
@@ -20,7 +21,7 @@ Note: Permissions can be given to someone who isn't a moderator but this only la
 * [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and move the Give Stars panel
 * [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and move the Round Controls
 * [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and move the Action Log panel
-* Edit and save [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Keywords)
+
 
 
 
