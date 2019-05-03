@@ -6,10 +6,7 @@ Note: Permissions can be given to someone who isn't a moderator but this only la
 [How to give permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions)
 
 ## Affecting All Viewers
-* [Create offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
-* [Edit offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
-* [Unlock offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
-* [Resolve offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
+* [Create and manage offers](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
 * [End and begin rounds](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
 * [Gift Stars to all players](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))
 * Edit and save [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Keywords)
