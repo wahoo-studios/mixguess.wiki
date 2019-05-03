@@ -177,7 +177,7 @@ Players can’t make guesses on offers that are actively being resolved (e.g. a 
 
 It’s often easiest to quickly lock all the offers that aren’t already locked, and then take your time resolving each offer before ending the round.
 
-
+<a name="giftingstars"></a> 
 # Gifting Stars
 
 Celebrating in-game events by gifting stars to all players can be a cool way to keep players connected to the streamer’s immediate experience, even if there was no offer around that event.
