@@ -15,10 +15,6 @@ Whenever the app is disconnected, the MixGuess interactive experience won't show
 
 MixGuess will keep its current state, so when you reconnect, it will have the same leaderboards and active offers you had before you disconnected.
 
-The hotkeys for this feature are:
-* ALT-C : Connect
-* ALT-D : Disconnect
-
 ### Stream Deck plugin for remote connect/disconnect
 
 If you use an Elgato Stream Deck, you can use it to disconnect and reconnect mixguess.  Download this file:
