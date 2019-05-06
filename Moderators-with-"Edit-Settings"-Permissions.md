@@ -1,4 +1,4 @@
-# Edit Settings' Abilities
+# What A Moderator Can Do With Edit Settings
 
 When the host turns on **Edit Settings** for a moderator, the following abilities are activated:<br>
 Note: Permissions can be given to someone who isn't a moderator but this only lasts for one session.
