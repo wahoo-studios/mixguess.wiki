@@ -42,9 +42,6 @@ You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixgue
 
 **Moderators**
 * [Moderator Settings](https://github.com/wahoo-studios/mixguess/wiki/Moderator-Settings)
-     * [Moderators with "Edit Settings" permissions](https://github.com/wahoo-studios/mixguess/wiki/Moderators-with-%22Edit-Settings%22-Permissions)
-     * [Moderators with "Run Game" permissions](https://github.com/wahoo-studios/mixguess/wiki/Moderators-with-%22Run-Game%22-Permissions)
-* Mod View
 * Audio
 * [Show/Hide UI](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI)
 * [Move UI](https://github.com/wahoo-studios/mixguess/wiki/Move-UI)
@@ -57,6 +54,9 @@ You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixgue
 
 **Host Information**
 * [Setting Permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions) <br>
+     * [Moderators with "Edit Settings" permissions](https://github.com/wahoo-studios/mixguess/wiki/Moderators-with-%22Edit-Settings%22-Permissions)
+     * [Moderators with "Run Game" permissions](https://github.com/wahoo-studios/mixguess/wiki/Moderators-with-%22Run-Game%22-Permissions)
+* Mod View
 * [Autofeed Settings](https://github.com/wahoo-studios/mixguess/wiki/Autofeed-Settings) 
 
 **Additional Reference**
