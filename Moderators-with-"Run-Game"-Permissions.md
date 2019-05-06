@@ -1,4 +1,4 @@
-# Run Game's Abilities
+# What Moderators Can Do With Run Game Permissions
 
 When the host turns on **Run Game** for a moderator, the following abilities are activated:<br>
 Note: Permissions can be given to someone who isn't a moderator but this only lasts for one session.
