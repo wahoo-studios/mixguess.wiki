@@ -16,3 +16,5 @@ Note: Permissions can be given to someone who isn't a moderator but this only la
 * [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and [move](https://github.com/wahoo-studios/mixguess/wiki/Move-UI) the Give Stars panel
 * [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and [move](https://github.com/wahoo-studios/mixguess/wiki/Move-UI) the Stats panel
 * [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and [move](https://github.com/wahoo-studios/mixguess/wiki/Move-UI) the Round Controls
+
+**[How to set permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions)**
