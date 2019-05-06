@@ -22,6 +22,8 @@ Note: Permissions can be given to someone who isn't a moderator but this only la
 * [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and move the Round Controls
 * [Show, hide](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI) and move the Action Log panel
 
+**[How to set permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions)**
+
 
 
 
