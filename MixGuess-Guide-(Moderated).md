@@ -39,7 +39,7 @@ You can ignore the **Preset** and **Category** pulldown menus for now, or refer 
 
 **Lock Timer** determines how long players have to guess on an offer before it locks.  It’s usually a good idea to put in a time here, e.g. 45 seconds, depending on the event (see details below).
 
-**End Offer Timer** determines when the offer should expire.  Offers must still be manually resolved by a moderator, but this timer lets players see when you expect to resolve it.
+**End Offer Timer** determines when the offer should expire.  Offers must still be manually resolved by a moderator, but this timer lets players see when you expect to resolve it.  A time of **0** means the offer doesn't expire from time.
 
 Using the keyword **[time]** in the **description** will refer to this time and update as it counts down, e.g. “_get a kill in [time]_?” will translate to “_get a kill in 1:19_”
 
