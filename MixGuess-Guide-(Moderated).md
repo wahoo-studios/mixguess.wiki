@@ -94,6 +94,7 @@ All offers must be resolved before the round can end.
 
 **Begin Round** will clear the current round leaderboard and let you create new offers.
 
+Each new round resets player stars, so all players have a fair chance to compete for the next round win.
 
 # Advanced Offer Editing
 
