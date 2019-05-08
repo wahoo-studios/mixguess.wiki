@@ -317,13 +317,13 @@ Have moderators hold their own **voice chat** while they’re watching the strea
 
 ## Calling out Things to Viewers (Host or Moderators)
 
-E.g. “Looks like everyone guessed I’ll win this match!”
+E.g. “Everyone guessed I’ll win this match!”
 
-“Everyone is guessing no!  Nobody wants to go against the grain?”
+“Everyone is guessing no!  Nobody wants to go against the crowd and say yes?”
 
-Leaderboard state:  “Dave is pulling ahead, guys… 1000 tickets and the next closest is 650!  Come on, Reginald, you can catch him!”
+“Will I get a kill in the next 2 minutes?  Now's your chance to make your guesses!”
 
-[What are some less obvious things we can call their attention too? This will partly depend on what we display.]
+Leaderboard state:  “Dave is pulling ahead… 1000 stars and the next closest is 650!”
 
 <a name="usingrounds"></a> 
 ## Using Rounds
