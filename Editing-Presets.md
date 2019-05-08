@@ -1,16 +1,17 @@
 These are instructions for advanced usage of presets - creating preset JSON files to save time when making offers later.
 
-##Adding New Presets
+## Adding New Presets
+
 The default presets are loaded from JSON files in the “offers” folder where the MixGuess game client was installed. You can add new JSON files or edit the existing ones to add new presets.
 
 Make sure these are valid JSON files when you’re done - we recommend using an online JSON editor that checks your changes. When creating a new offer preset file, it’s easiest to start with a copy of an existing one.
 
-##Uploading Presets
+## Uploading Presets
 Mods can upload preset JSON files. This allows a remote mod (who doesn’t have access to the “offers” folder where MixGuess is installed) to use their own presets. This also makes those presets available to other mods. This is not currently saved across MixGuess sessions - the next time the game client is run, it will just have the default presets loaded.
 
 Use the same format as the preset files in the “offers” folder. Make sure the file is valid JSON before uploading. Use the from category pulldown and choose the upload new… option to upload a new preset.
 
-##Example Preset JSON file contents
+## Example Preset JSON file contents
 ```
 {
 	"label" : "Example Presets",
@@ -39,5 +40,5 @@ Use the same format as the preset files in the “offers” folder. Make sure th
 }
 ```
 
-##Presets and Localization
+## Presets and Localization
 Each preset fills in offer values in a single language. If there’s a localized version of the presets you want, they will be in a specific preset file marked with that language, e.g. “fifa_offers_es” for Spanish.
