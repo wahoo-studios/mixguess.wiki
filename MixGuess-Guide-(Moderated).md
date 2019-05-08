@@ -325,6 +325,13 @@ Leaderboard state:  “Dave is pulling ahead, guys… 1000 tickets and the next 
 
 [What are some less obvious things we can call their attention too? This will partly depend on what we display.]
 
+<a name="usingrounds"></a> 
+## Using Rounds
+
+Each round starts all players on a level playing field, with the same number of stars.  Breaking a long experience into short rounds makes the game more fun for new players, or players who have made bad guesses and have no hope of catching up in the current round.  It also makes the experience more active, celebrating each individual round winner as the rounds come and go.
+
+We've found that 15 minutes is a good round length to shoot for, but see below for suggestions on where to end rounds.
+
 <a name="endingrounds"></a> 
 ## Ending Rounds
 
@@ -336,7 +343,7 @@ Some example reasons for ending a round:
 
 
 
-*   End of a game round/match
+*   End of a game round/match/level
 *   Player Death
 *   Completion of a quest
 *   End on a regular timer (if taking this approach it can be handy to tie this to the timer to one of your offers)
