@@ -225,7 +225,7 @@ Any player who makes a guess in a round will show up in the round leaderboard.
 Scores in the leaderboard reflect unused stars _plus_ any stars currently riding on a particular guess.
 
 
-# Suggestions on Being a Good Moderator
+# Best Practices for Moderators
 
 
 ## Writing Good Offers
