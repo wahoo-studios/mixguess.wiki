@@ -3,9 +3,11 @@
 
 # Overview
 
-MixGuess allows a Mixer streamer and/or moderators<sup>[1](#myfootnote1)</sup> to run a **guessing game** on top of a stream.  Players guess on events in the stream, earn stars, and compete on a leaderboard.
+MixGuess allows a Mixer streamer and/or moderators<sup>[1](#myfootnote1)</sup> to run a **guessing game** on top of a stream.  Players guess on events in the stream, earn stars, and compete on leaderboards.
 
-Moderators can create, edit, and resolve custom “offers” which players guess on.
+**Moderators** can create, edit, and resolve custom “offers” which players guess on.
+
+Each **round** of guessing gives players a fresh start to compete for a win in the Round Wins leaderboard.
 
 Moderators determine when/how to resolve offers, decide when a round starts/ends, and can gift stars to players whenever they like.
 
