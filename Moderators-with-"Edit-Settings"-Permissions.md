@@ -8,7 +8,6 @@ _**Note:** MixGuess is under development. **New features** may appear in MixGues
 [How to moderate MixGuess?](https://drive.google.com/a/wahoo.com/file/d/1ITfJX3ODy-hq_yEDm6PmfN_cmRXjnbVs/view?usp=sharing)
 <br>
 (Non-automated offers)
-
 <br>
 
 # What A Moderator Can Do With Edit Settings
