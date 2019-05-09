@@ -1,3 +1,16 @@
+## Videos 
+_**Note:** MixGuess is under development. **New features** may appear in MixGuess that **aren't shown in these videos**._ <br>
+
+<img src="https://i.imgur.com/ouMCbTy.png" width="" height="64"> <br>
+[What is MixGuess?](https://drive.google.com/a/wahoo.com/file/d/10uJj1R4_rcRhr_clx_HzdjcoJWe-JQPi/view?usp=sharing)
+
+<img src="https://i.imgur.com/nbtaiAy.png" width="" height="64"> <br>
+[How to moderate MixGuess?](https://drive.google.com/a/wahoo.com/file/d/1ITfJX3ODy-hq_yEDm6PmfN_cmRXjnbVs/view?usp=sharing)
+<br>
+(Non-automated offers)
+
+<br>
+
 # What A Moderator Can Do With Edit Settings
 
 When the host turns on **Edit Settings** for a moderator, the following abilities are activated:<br>
