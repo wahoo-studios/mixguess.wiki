@@ -1,14 +1,30 @@
-## Creating Offers   
+# Creating Offers   <br>
 
-Click on one of the **green slots** on the left to create/edit an offer.  Fill in details as desired.  Watch the **preview** pane on the left which shows exactly how the offer will appear to players.
+<img src="https://i.imgur.com/UA90WL9.jpg" width="380"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28">
+<br>
+Click on one of the **slots** on the left to create/edit an offer.  Fill in details as desired.  Watch the **preview** pane on the left which shows exactly how the offer will appear to players.
 
-You can ignore the **Preset** and **Category** pulldown menus for now, or refer to _Presets_ section below.
+You can ignore the **Preset** and **Offers** pulldown menus for now, or refer to _Presets_ section below.
+
+## Description  <br>
+![](https://i.imgur.com/GkHksue.jpg) <br>
+Put the offer (question) here. You can see a preview of how it will look if you look at the active slot.
+
+## Format Characters  <br>
+Use these special formatting to highlight or emphasize words in your description.
+
+## Timers <br>
+![](https://i.imgur.com/zi7My9j.jpg)
 
 **Lock Timer** determines how long players have to guess on an offer before it locks.  It’s usually a good idea to put in a time here, e.g. 45 seconds, depending on the event (see details below).
 
 **End Offer Timer** determines when the offer should expire.  Offers must still be manually resolved by a moderator, but this timer lets players see when you expect to resolve it.  A time of **0** means the offer doesn't expire from time.
 
 Using the keyword **[time]** in the **description** will refer to this time and update as it counts down, e.g. “_get a kill in [time]_?” will translate to “_get a kill in 1:19_”
+
+## Keywords <br>
+![](https://i.imgur.com/UCRFDhb.jpg) <br>
+You can add new keywords. The word on the left will be replaced by the word on the right. Keywords can also be used in preset and automatically generated offers. 
 
 **Multiplier** determines how much a player is rewarded for a correct guess.
 
