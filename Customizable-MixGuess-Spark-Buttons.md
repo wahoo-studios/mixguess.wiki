@@ -6,10 +6,28 @@
 * Spark buttons can **affect and improve the MixGuess game**
 
 ## **Settings Location** <br>
-<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/aFV9vn2.png" width="" height="28"> 
+<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/wveDqqJ.png" width="" height="28"> 
 <br>
 <br>
 Note: The Edit Spark Buttons settings can only be accessed by a player with "Edit Settings" permissions. Learn more about permissions [here](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions).
+
+## Spark Button Location (Feature Coming Soon!)<br>
+You can choose to have the spark buttons appear in one of two locations. They can appear below the stream or appear in a modal dialog box that is accessed by clicking on the user icon in the top left. <br>
+
+<img src="https://i.imgur.com/mcSdjuV.jpg" width="625" height=" "> <br>
+
+When the spark buttons are below the stream, **three buttons** will appear to the left of the spark buttons for **hosts and moderators** with the correct permissions. 
+
+* Show - toggles the spark button's visibility on and off for yourself 
+* Enable - toggles the spark buttons on and off for everyone
+* Below - toggles the spark button's location below the stream
+
+When the spark buttons are NOT below the stream, only two buttons appear:
+
+![](https://i.imgur.com/7YsOiyF.jpg)
+
+Stream viewers (without permissions) will see a "show" button that will allow them to turn off the spark button visibility for themselves. This option eliminates the need to turn off MixPlay in order to see a larger view of the stream. 
+
 
 ## **Customize Spark Buttons**
 This menu allows you to customize and test the 15 buttons appearing in the Spark Actions menu.
