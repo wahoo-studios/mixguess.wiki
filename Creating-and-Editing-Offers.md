@@ -23,11 +23,11 @@ Use these special formatting to highlight or emphasize words in your description
 Using the keyword **[time]** in the **description** will refer to this time and update as it counts down, e.g. “_get a kill in [time]_?” will translate to “_get a kill in 1:19_”
 
 ## Keywords <br>
-![](https://i.imgur.com/UCRFDhb.jpg) <br>
-You can add new keywords. The word on the left will be replaced by the word on the right. Keywords can also be used in preset and automatically generated offers. 
+Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) for more information about keywords. <br>
 
-**Multiplier** determines how much a player is rewarded for a correct guess.
 
+## Summary
+![](https://i.imgur.com/ieOdOVd.jpg) <br>
 **Summary** only shows up when an offer is collapsed, as a way for players to remember which offer is which without having to interact with them.  (Note that moderators always see uncollapsed offers, so the summary won’t show up for you after the offer is created.)
 
 Click the **Offer** button when you’re ready for the offer to appear to players.
