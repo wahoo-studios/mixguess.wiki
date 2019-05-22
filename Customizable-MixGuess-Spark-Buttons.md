@@ -1,7 +1,7 @@
 **Create your customized spark buttons in MixGuess.**
 
 ### **Benefits of MixGuess spark buttons:**
-* The **screen size** of your stream is not shrunk by a spark board.
+* The **screen size** of your stream is not shrunk by a spark board when the buttons are not below the stream.
 * **Mobile** and **console** versions are **automatically** generated without any extra effort
 * Spark buttons can **affect and improve the MixGuess game**
 
@@ -16,7 +16,7 @@ You can choose to have the spark buttons appear in one of two locations. They ca
 
 <img src="https://i.imgur.com/mcSdjuV.jpg" width="625" height=" "> <br>
 
-When the spark buttons are below the stream, **three buttons** will appear to the left of the spark buttons for **hosts and moderators** with the correct permissions. 
+When the spark buttons are below the stream, **three buttons** will appear to the left of the spark buttons for **hosts and moderators** with the correct permissions. Stream viewers (without permissions) will see a "show" button that will allow them to turn off the spark button visibility for themselves. This option allows stream viewers to see a larger stream while still engaging with MixGuess.
 
 * Show - toggles the spark button's visibility on and off for yourself 
 * Enable - toggles the spark buttons on and off for everyone
@@ -25,8 +25,6 @@ When the spark buttons are below the stream, **three buttons** will appear to th
 When the spark buttons are NOT below the stream, only two buttons appear:
 
 ![](https://i.imgur.com/7YsOiyF.jpg)
-
-Stream viewers (without permissions) will see a "show" button that will allow them to turn off the spark button visibility for themselves. This option eliminates the need to turn off MixPlay in order to see a larger view of the stream. 
 
 
 ## **Customize Spark Buttons**
