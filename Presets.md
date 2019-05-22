@@ -20,7 +20,7 @@ We suggest using a json editor. If they are not in the correct format, they won'
 
 **Keywords** can be used in presets. You can also choose the icon for a preset offer by inserting the correct icon name. You can see the icon name by hovering over the icon with your mouse button in the icon select menu.
 
-Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) for more information about keywords. <br>
+Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Keywords) for more information about keywords. <br>
 
 
 <img src="https://i.imgur.com/MzXK2Jr.jpg" width="380"> 
