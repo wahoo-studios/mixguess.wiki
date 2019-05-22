@@ -38,7 +38,7 @@ Mod with "Edit Settings" permissions can adjust specific elements (indicated in 
 
 Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Customize-UI) for more information.
 
-### **Keyword**
+### **Keywords**
 ![](https://i.imgur.com/LYgmMqi.png)<br>
 Keywords are special words you can use in offer descriptions and chat text. The game will automatically replace any keywords it finds with the correct text.
 
