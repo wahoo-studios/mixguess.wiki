@@ -1,6 +1,6 @@
 # Creating Offers   <br>
 
-<img src="https://i.imgur.com/UA90WL9.jpg" width="380"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28">
+<img src="https://i.imgur.com/UA90WL9.jpg" width="380">
 <br>
 Click on one of the **slots** on the left to create/edit an offer.  Fill in details as desired.  Watch the **preview** pane on the left which shows exactly how the offer will appear to players.
 
@@ -23,7 +23,7 @@ Use these special formatting to highlight or emphasize words in your description
 Using the keyword **[time]** in the **description** will refer to this time and update as it counts down, e.g. “_get a kill in [time]_?” will translate to “_get a kill in 1:19_”
 
 ## Keywords <br>
-Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Key-Words) for more information about keywords. <br>
+Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Keywords) for more information about keywords. <br>
 
 
 ## Summary
