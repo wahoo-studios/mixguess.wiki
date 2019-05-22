@@ -5,12 +5,11 @@
 * **Mobile** and **console** versions are **automatically** generated without any extra effort
 * Spark buttons can **affect and improve the MixGuess game**
 
-## **Settings Location**
-Start by pressing the settings button. <br>
-![](https://i.imgur.com/n3ySbZx.png) <br>
-Then press the **"Customize Spark Buttons"** button. <br>
-![](https://i.imgur.com/aFV9vn2.png) <br>
-Note: The Channel Currency settings can only be accessed by a player with "Edit Settings" permissions.
+## **Settings Location** <br>
+<img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/aFV9vn2.png" width="" height="28"> 
+<br>
+<br>
+Note: The Channel Currency settings can only be accessed by a player with "Edit Settings" permissions. Learn more about permissions [here](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions).
 
 ## **Customize Spark Buttons**
 This menu allows you to customize and test the 15 buttons appearing in the Spark Actions menu.
