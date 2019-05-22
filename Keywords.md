@@ -13,8 +13,11 @@ Example Keywords:<br>
 * **Streamer**: Replaced with your Mixer user name
 * **Game**: Replaced with the name of the game you're streaming (as set in your broadcast dashboard on Mixer)  
 * **Winner**: Replaced with the name of the round winner.
+<br>
+<img src="https://i.imgur.com/UCRFDhb.jpg" width="380"> 
+<br>
+<br>
 
-![](https://i.imgur.com/4obVg3T.png) <br>
 * The words on the left are the words typed into offers and chat messages. <br>
 * The words to the right are the words that replace the words to the left. This is what the user actually sees. <br>
 
