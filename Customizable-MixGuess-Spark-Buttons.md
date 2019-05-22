@@ -9,7 +9,7 @@
 <img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/aFV9vn2.png" width="" height="28"> 
 <br>
 <br>
-Note: The Channel Currency settings can only be accessed by a player with "Edit Settings" permissions. Learn more about permissions [here](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions).
+Note: The Edit Spark Buttons settings can only be accessed by a player with "Edit Settings" permissions. Learn more about permissions [here](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions).
 
 ## **Customize Spark Buttons**
 This menu allows you to customize and test the 15 buttons appearing in the Spark Actions menu.
