@@ -1,4 +1,4 @@
-# Using Button Commands with FireBot
+# Using Button Commands with Firebot
 
 By using the "Button Commands" feature you can hook any Firebot command to a MixGuess spark button.
 
