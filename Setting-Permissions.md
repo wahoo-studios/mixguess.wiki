@@ -10,9 +10,11 @@ In the MixGuess app, click on settings and then Mod Permissions
 
 ### Edit Settings
 This permission allows a viewer to edit spark buttons, chat bot settings, and other settings.
+Learn more about what you can do with Edit Setting permissions by clicking [**here.**](https://github.com/wahoo-studios/mixguess/wiki/Moderators-with-%22Edit-Settings%22-Permissions)
 
 ### Run Game
 This permission allows a viewer to make guess offers, start and end rounds, and other things involved in running a round of guessing.  This will _not_ allow editing of spark buttons.
+Learn more about what you can do with Run Game permissions by clicking [**here.**](https://github.com/wahoo-studios/mixguess/wiki/Moderators-with-%22Run-Game%22-Permissions)
 
 ### Owner
 The channel owner is listed at the top.  If you want to see moderator ui when viewering your own stream in a browser, you'll need to give yourself permissions.
