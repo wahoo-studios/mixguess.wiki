@@ -44,11 +44,11 @@ Use the same format as the preset files in the “offers” folder. Make sure th
 
 Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Keywords) for more information about keywords. <br>
 
-
+**Feature Coming Soon!** <br>
 <img src="https://i.imgur.com/MzXK2Jr.jpg" width="380"> 
 <br>
 
-You can also choose the **icon to use a preset offer** by inserting the correct icon name. You can see the icon name by hovering over the icon with your mouse button in the icon select menu.
+You can choose the **icon to use in a preset offer** by inserting the correct icon name. You can see the icon name by **hovering over** the icon with your mouse in the select icon menu.
 
 ## Presets and Localization
 Each preset fills in offer values in a single language. If there’s a localized version of the presets you want, they will be in a specific preset file marked with that language, e.g. “fifa_offers_es” for Spanish.
