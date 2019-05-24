@@ -63,6 +63,9 @@ You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixgue
 * [UI Customization](https://github.com/wahoo-studios/mixguess/wiki/UI-Customization)
 * [One MixPlay at a Time](https://github.com/wahoo-studios/mixguess/wiki/One-at-a-Time)
 * [Mix It Up with MixGuess](https://github.com/wahoo-studios/mixguess/wiki/Mix-It-Up-with-MixGuess)
+* [Firebot with MixGuess](https://github.com/wahoo-studios/mixguess/wiki/Firebot-with-MixGuess)
+
+
 
 
 
