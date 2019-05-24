@@ -22,3 +22,16 @@ Example Keywords:<br>
 * The words to the right are the words that replace the words to the left. This is what the user actually sees. <br>
 
 The keywords listed on this menu can be used several places within MixGuess, primarily in offer descriptions and chat messages. Additional special keywords may be used in specific places in MixGuess, such as with [button commands](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) or when using the [award channel currency](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support) feature.
+
+## Default Keywords
+
+The following keywords have default replacements:
+* streamer
+* game
+* credits
+
+The default steamer name is the Mixer account name.
+The default game name is the game you have set in your stream
+The default credits name and icon is set in a json file. You can learn more about customizing UI [**here.**](https://github.com/wahoo-studios/mixguess/wiki/UI-Customization)
+
+You can **change these defaults** by simply typing in a new word in the field to the right. Once you have made this change you can **reset it back to the default** by clicking the button that appears to the right of this field.
