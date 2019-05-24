@@ -52,7 +52,8 @@ You can change 3 option for each answer.
 
 You can use the **Link toggle button** on the left to set all the multipliers to the same value.
 
-Note:_ MixGuess tries to retain the information for each answer when it is turned off an back on again._
+**Note:** _You create an offer with **all the answers off**. This allows you to put in a question or message that doesn't affect the score._ <br>
+**Note:** _MixGuess tries to retain the information for each answer when it is turned off an back on again._
 
 ## Change Icon <br>
 
@@ -72,7 +73,6 @@ Click the **Offer** button when you’re ready for the offer to appear to player
 If you want to save your changes but delay making this offer to players, click **Save**.  The next time you open that offer for editing, your changes will still be there.
 
 For **more details**, see _Advanced Offer Editing_ below, or refer to the reference guide in-game (click on the ? icon near the top of the Edit Offer window).
-
 
 ## Editing Existing Offers
 
