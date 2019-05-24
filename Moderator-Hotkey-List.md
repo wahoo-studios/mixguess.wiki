@@ -3,7 +3,7 @@ As a moderator you can use hotkeys to be more efficient:
 ## PC Hotkeys: <br>
 
 
-1,2,3,4,5 - current action for this slot number
+1,2,3,4,5 - current action for this slot
 (see below) <br>
 <img src="https://i.imgur.com/WEgv2kO.jpg" width="200" height=" ">
 
@@ -20,7 +20,8 @@ As a moderator you can use hotkeys to be more efficient:
 
 5 - offer 5 placed into slot 5
 
-The **offer order is determined** by the **Favorites and Recent Offers** list. Learn more by clicking on this [link](https://github.com/wahoo-studios/mixguess/wiki/Favorites-and-Recent-Offers).
+The **offer order is determined** by the **Favorites and Recent Offers** list. <br>
+Learn more by clicking on this [link](https://github.com/wahoo-studios/mixguess/wiki/Favorites-and-Recent-Offers).
 
 **When an offer is already in a slot:** <br>
 <img src="https://i.imgur.com/lIW5Txx.jpg" width="200" height=" ">
