@@ -5,7 +5,11 @@
 
 Click on one of the **slots** on the left to create/edit an offer. The dialog box above will appear. Fill in details as desired.  Watch the **preview** pane on the left which shows exactly how the offer will appear to players.
 
-You can ignore the **Preset** and **Offers** pulldown menus for now, or refer to _[Using Presets](https://github.com/wahoo-studios/mixguess/wiki/Using-Presets)_ section.
+
+![](https://i.imgur.com/RKyAd5u.jpg) <br>
+You can ignore the **Preset** and **Offers** pulldown menus for now, or refer to _[**Using Presets**](https://github.com/wahoo-studios/mixguess/wiki/Using-Presets)_ section. <br>
+
+You can also learn more about how to use the Favorites and Recent Offers menu (heart button) by clicking [**here.**](https://github.com/wahoo-studios/mixguess/wiki/Favorites-and-Recent-Offers)
 
 ## Description  <br>
 ![](https://i.imgur.com/GkHksue.jpg) <br>
