@@ -21,7 +21,7 @@ Example Keywords:<br>
 * The words on the left are the words typed into offers and chat messages. <br>
 * The words to the right are the words that replace the words to the left. This is what the user actually sees. <br>
 
-The keywords listed on this menu can be used several places within MixGuess, primarily in offer descriptions and **MixGuess** chat messages. Additional special keywords may be used in specific places in MixGuess, such as with [button commands](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) or when using the [award channel currency](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support) feature.
+The keywords listed on this menu can be used several places within MixGuess, primarily in **offer descriptions** and **MixGuess chat messages**. Additional special keywords may be used in specific places in MixGuess, such as with [button commands](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons) or when using the [award channel currency](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support) feature.
 
 ## Default Keywords
 
