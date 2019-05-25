@@ -1,13 +1,14 @@
 # Using Button Commands with Firebot
 
-By using the "Button Commands" feature you can hook any Firebot command to a MixGuess spark button.
+By using the "Button Commands" feature in MixGuess you can hook any Firebot command to a MixGuess spark button. <br>
+_If needed, you can download Firebot_ [**here.**](https://crowbartools.com/tools/firebot/)
 
 ## Walkthrough
-In this example, we'll show you how to set up a button to call a command when a user presses a MixGuess spark button.
+In this example, we'll show you how to set up a button to **call a command when a user presses a MixGuess spark button**.
 
 The first step is creating the command in Firebot.
 
-### Firebot Commands
+### Create a Command in Firebot
 Open the Edit command menu and add a new command:
 
 _Commands -> New command_
@@ -32,7 +33,7 @@ Close the "Edit Command" menu by pressing "Save Changes" button.
 
 You now have a command that will play a sound effect whenever a valid user types "!50ksparks" in chat.
 
-#### Assigning Existing Button Effects
+### Assigning Existing Button Effects
 You may already have effects you've set up on existing MixPlay buttons. If this is the case, you can create a command using the effects you've already configured.
 
 Start by copying the effects from your existing button:
