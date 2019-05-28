@@ -126,7 +126,7 @@ You can [add your own presets](https://github.com/wahoo-studios/mixguess/wiki/Ed
 
 ## Recents/Favorites
 
-Click on the **heart icon **to access recent and favorite offers.  Any offer you’ve edited recently will show up in the list of recents.  Click on an item in the list to fill your current offer window with the same values.
+Click on the **heart icon** to access recent and favorite offers.  Any offer you’ve edited recently will show up in the list of recents.  Click on an item in the list to fill your current offer window with the same values.
 
 We’re working on a way to mark “favorites” in this list, but it’s not done.
 
