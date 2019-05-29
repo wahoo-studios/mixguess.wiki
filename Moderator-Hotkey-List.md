@@ -11,7 +11,7 @@ Number keys 1-5 - current action for this slot
 
 An offer will be created in the slot.
 
-The **offer used** for a slot is determined by the offers appearing in the [**Favorites and Recent Offers**](https://github.com/wahoo-studios/mixguess/wiki/Favorites-and-Recent-Offers) list. The first five offers in the list are assigned to the five offer slots, the first offer will appear in slot one, the second in slot two, and so on.<br>
+The **offer used** for a slot is determined by the offers appearing in the [**Favorites and Recent Offers**](https://github.com/wahoo-studios/mixguess/wiki/Favorites-and-Recent-Offers) list. The first five offers in the list are assigned to the five offer slots; the first offer will appear in slot one, the second in slot two, and so on.<br>
 
 **When an offer is already in a slot:** <br>
 <img src="https://i.imgur.com/lIW5Txx.jpg" width="200" height=" "><br>
