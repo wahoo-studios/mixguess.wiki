@@ -1,51 +1,31 @@
-As a moderator you can use hotkeys to be more efficient:
+A moderator running a game can use hotkeys to quickly and easily perform specific actions in the game.
 
 ## PC Hotkeys: <br>
 
-
-1,2,3,4,5 - current action for this slot
+Number keys 1-5 - current action for this slot
 (see below) <br>
 <img src="https://i.imgur.com/WEgv2kO.jpg" width="200" height=" ">
 
 **When the offer slot is empty:** <br>
-<img src="https://i.imgur.com/ZbR3yUm.jpg" width="200" height=" ">
+<img src="https://i.imgur.com/ZbR3yUm.jpg" width="200" height=" "><br>
 
-1 - offer 1 placed into slot 1
+An offer will be created in the slot.
 
-2 - offer 2 placed into slot 2
-
-3 - offer 3 placed into slot 3
-
-4 - offer 4 placed into slot 4
-
-5 - offer 5 placed into slot 5
-
-The **offer order is determined** by the **Favorites and Recent Offers** list. <br>
-Learn more by clicking on this [link](https://github.com/wahoo-studios/mixguess/wiki/Favorites-and-Recent-Offers).
+The **offer used** for a slot is determined by the offers appearing in the [**Favorites and Recent Offers**](https://github.com/wahoo-studios/mixguess/wiki/Favorites-and-Recent-Offers) list. The first five offers in the list are assigned to the five offer slots, the first offer will appear in slot one, the second in slot two, and so on.<br>
 
 **When an offer is already in a slot:** <br>
-<img src="https://i.imgur.com/lIW5Txx.jpg" width="200" height=" ">
+<img src="https://i.imgur.com/lIW5Txx.jpg" width="200" height=" "><br>
 
-1 - open resolution for slot 1
-
-2 - open resolution for slot 2
-
-3 - open resolution for slot 3
-
-4 - open resolution for slot 4
-
-5 - open resolution for slot 5
-
+The resolve menu for the slot will be opened.
 
 **When the resolve offer menu is open:** <br>
+The moderator can press a hotkey to quickly pick the correct resolution, toggle the lock on the offer, or press the slot hotkey again to close the resolution menu.
 
-q - answer 1 correct
+* q - answer 1
+* w - answer 2
+* e - answer 3
+* r - answer 4
+* t - refund
+* space bar - lock/unlock
 
-w - answer 2 correct
-
-e - answer 3 correct
-
-r - answer 4 correct
-
-space bar - lock and unlock 
-
+Note: pressing the slot hotkey for another slot will still act on that slot, creating a new offer or changing to the resolution menu for the offer.
