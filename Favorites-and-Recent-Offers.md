@@ -1,9 +1,10 @@
- Use the Favorites and Recent Offers menu to avoid typing the same offers over and over. <br>
+ Use the Favorites and Recent Offers menu to access your offers quickly.
 
-![](https://i.imgur.com/Hnbk268.jpg))
+To reuse an offer, click on the **heart button** in the upper left of the **edit offer screen** to open the Favorites/Recent menu and click on the name of the desired offer.
+<br>
 
-By default offers will appear in this list in the order they have been created. Starting with the most recent at the top. You can lock an offer by selecting the heart icon and making it a favorite. The Favorites will be listed at the top, in the order they have been selected, followed by the recent offers.
+![](https://i.imgur.com/Hnbk268.jpg)
 
-Select an offer from the **edit offer screen** by clicking on the **heart button** in the upper right and then selecting an offer.
+By default, offers appear in this list when offered in the game. They appear based on the order they were given in, with the most recent appearing at the top. You can mark an offer as a favorite by clicking on the heart icon next to it. Marking an offer as a favorite will move it to a permanent section at the top of the list, preventing it from rolling off the list as more offers are created. Any offers listed in the favorites section are listed in the order they were marked as favorites.
 
-The Favorites and Recent Offer list in this menu also **determines the order of the offers selected when using** [**Hotkeys.**](https://github.com/wahoo-studios/mixguess/wiki/Moderator-Hotkey-List)
+How offers are listed on this menu also **determines the offers given when using** [**Hotkeys.**](https://github.com/wahoo-studios/mixguess/wiki/Moderator-Hotkey-List)
