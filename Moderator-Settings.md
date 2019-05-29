@@ -1,6 +1,6 @@
 The settings menu contains a large number of buttons and controls that allow you to customize the MixGuess experience.  Which controls you can see on this menu will depend on the permissions you've been given.
 
-See the [Setting Permissons](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions) page for information on permissions.
+See the [Setting Permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions) page for information on permissions.
 
 ## **Settings Button**
 <img src="https://i.imgur.com/n3ySbZx.png" width="28" height="28"> <br>
