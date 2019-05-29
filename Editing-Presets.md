@@ -21,20 +21,41 @@ Use the same format as the preset files in the “offers” folder. Make sure th
 		"name": "Will [streamer] *win* this match?",
 		"multiplier": 3,
 		"lockTimer" : "45",
-		"betTimer" : "0"
+		"betTimer" : "0",
+	  	"linkedMultiplierIsToggled" : true,
+		"answers" : [
+			{"active": true, "name": "Yes", "multi": 3, "icon": "YES"},
+			{"active": true, "name": "No", "multi": 3, "icon": "NO"},
+			{"active": false},
+			{"active": false}
+		]
 	  },
 	  {
 		"summary": "1000 score",
 		"name": "Will [streamer] reach *1000 score* in [time]?",
 		"multiplier": 2,
 		"lockTimer" : "45",
-		"betTimer" : "3:00"
+		"betTimer" : "3:00",
+	  	"linkedMultiplierIsToggled" : true,
+		"answers" : [
+			{"active": true, "name": "Yes", "multi": 2, "icon": "YES"},
+			{"active": true, "name": "No", "multi": 2, "icon": "NO"},
+			{"active": false},
+			{"active": false}
+		]
 	  },
 	  {
 		"name": "Will [streamer] *survive* [time]?",
 		"multiplier": 2,
 		"lockTimer" : "45",
-		"betTimer" : "2:00"
+		"betTimer" : "2:00",
+	  	"linkedMultiplierIsToggled" : true,
+		"answers" : [
+			{"active": true, "name": "Yes", "multi": 2, "icon": "YES"},
+			{"active": true, "name": "No", "multi": 2, "icon": "NO"},
+			{"active": false},
+			{"active": false}
+		]
 	  }
 	]
 }
