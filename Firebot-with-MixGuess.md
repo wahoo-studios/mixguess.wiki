@@ -11,17 +11,22 @@ The first step is creating the command in Firebot.
 ### Create a Command in Firebot
 Open the Edit command menu and add a new command:
 
-_Commands -> New command_
+_Commands -> New command_ <br>
+![](https://i.imgur.com/ytrc50o.jpg) 
 
 Type the chat command you would like to use for the new command in the box labeled "trigger."
 
-For our example, we will be using the command "!50ksparks"
+For our example, we will be using the command "!50ksparks" <br>
 
-Next, we need to set permissions for the command by selecting one of the options under the "Permissions" heading. The account you are using for the MixGuess chatbot must have the proper permission for the command to run. You have the option of allowing all users of a specific group to run the command, or you can limit the command to just the MixGuess bot by selecting "Individual" and typing in the name of the bot you are using for MixGuess.
+![](https://i.imgur.com/T7MdnWR.jpg)
+
+Next, we need to set **permissions** for the command by selecting one of the options under the "Permissions" heading. The account you are using for the MixGuess chatbot must have the proper permission for the command to run. You have the option of allowing all users of a specific group to run the command, or you can limit the command to just the MixGuess bot by selecting "Individual" and typing in the name of the bot you are using for MixGuess.
 
 In our case, our bot is a channel moderator, and we want to be able to run the command from other mod accounts, so we select "Group" and check the "Moderators" box.
 
-Once we have a command, we need to hook up an effect. For this example, we will be adding a sound.
+Once we have a command, we need to hook up an **effect**. For this example, we will be adding a sound. <br>
+
+![](https://i.imgur.com/dhYvBm9.jpg)
 
 Click on "New Effect" under the Effects header and then click on "Select or search for an effect..." on the window that opens up. You will see an extensive list of all the effects you can add to commands in Firebot. Scroll through this list until you find "Play Sound" and click on it
 
@@ -33,8 +38,10 @@ Close the "Edit Command" menu by pressing "Save Changes" button.
 
 You now have a command that will play a sound effect whenever a valid user types "!50ksparks" in chat.
 
-### Assigning Existing Button Effects
-You may already have effects you've set up on existing MixPlay buttons. If this is the case, you can create a command using the effects you've already configured.
+### Assigning Existing Button Effects 
+_(Skip this section if you don't need to copy an effect from an existing Firebot button)_
+
+You may **already have effects** you've set up on **existing MixPlay buttons**. If this is the case, you can create a command using the effects you've already configured.
 
 Start by copying the effects from your existing button:
 
