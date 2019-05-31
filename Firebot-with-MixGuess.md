@@ -39,17 +39,19 @@ Close the "Edit Command" menu by pressing "Save Changes" button.
 You now have a command that will play a sound effect whenever a valid user types "!50ksparks" in chat.
 
 ### Assigning Existing Button Effects 
-_(Skip this section if you don't need to copy an effect from an existing Firebot button)_
+**_(Skip this section if you don't need to copy an effect from an existing Firebot button.)_**
 
 You may **already have effects** you've set up on **existing MixPlay buttons**. If this is the case, you can create a command using the effects you've already configured.
 
 Start by copying the effects from your existing button:
 
-_Buttons -> "edit" in the upper right corner of the button with the effect you want to use - > Three verticle dots to the right of "Effects" ->  "Copy all effects"_
+_Buttons -> "edit" in the upper right corner of the button with the effect you want to use - > Three verticle dots to the right of "Effects" ->  "Copy all effects"_ <br>
+![](https://i.imgur.com/3JQYt6p.jpg)
 
 Once you've copied the effects, close the edit button menu.
 
-Now create your new command:
+Now create your new command: <br>
+![](https://i.imgur.com/bkvozkU.jpg)
 
 _Commands -> New command -> type command in box labeled "trigger"_
 
@@ -79,7 +81,8 @@ Press the "edit" button for the button you'd like to customize.
 
 Press the  "Button Commands" button on the Customize Button.
 
-Enter your command ("!50ksparks" in our example) under where it says "Button Command String" and press enter (or close the menu).
+Enter your command ("!50ksparks" in our example) under where it says "Button Command String" and press enter (or close the menu). <br>
+![](https://i.imgur.com/wDRx3Bd.jpg)
 
 Now when a player presses the button the bot will send a chat command "!50ksparks" to chat, triggering the effect in Firebot.
 
@@ -90,7 +93,8 @@ Seeing the "!50ksparks" command in chat every time a player presses a button can
 **YOU _MUST_ WHISPER THE COMMAND IF YOU ARE USING THE SAME ACCOUNT FOR THE MIXGUESS CHATBOT AND FIREBOT OTHERWISE FIREBOT WILL IGNORE THE COMMANDS.**
 
 ### Whispering the Button Command
-Open the Edit Button Command Menu and set "Whisper Button Command" to On.
+Open the Edit Button Command Menu and set "Whisper Button Command" to On. <br>
+![](https://i.imgur.com/G4EMaH2.jpg)
 
 _Settings->Customize Spark Buttons->Edit->Button Commands_
 
