@@ -1,7 +1,9 @@
 # Using Button Commands with Firebot
 
 By using the "Button Commands" feature in MixGuess you can hook any Firebot command to a MixGuess spark button. <br>
+
 _If needed, you can download Firebot_ [**here.**](https://crowbartools.com/tools/firebot/)
+We assume you already know how to use Firebot.
 
 ## Walkthrough
 In this example, we'll show you how to set up a button to **call a command when a user presses a MixGuess spark button**.
@@ -68,21 +70,23 @@ Make sure the Bot in MixGuess is enabled. Even if all other features of the bot 
 
 This should be set to on:
 
-_Settings->Chat Bot Settings->Enable Bot_
+_Settings->Chat Bot Settings->Enable Bot_ <br>
+<img src="https://i.imgur.com/T9BGHWB.jpg" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/oelNEdI.jpg" width="" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/AKn1N1P.jpg" width="" height="34"> <br>
 
 ### Setting up the Button Command
 Now we're ready to set the command for the button.
 
 Open the Customize Spark Buttons menu in MixGuess:
 
-_Settings->Customize Spark Buttons_
+_Settings->Customize Spark Buttons_<br>
+<img src="https://i.imgur.com/T9BGHWB.jpg" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/nArqzGM.jpg" width="" height="28"> <br>
 
 Press the "edit" button for the button you'd like to customize.
 
 Press the  "Button Commands" button on the Customize Button.
 
 Enter your command ("!50ksparks" in our example) under where it says "Button Command String" and press enter (or close the menu). <br>
-![](https://i.imgur.com/wDRx3Bd.jpg)
+<img src="https://i.imgur.com/wDRx3Bd.jpg" width="" height="220"> <br>
 
 Now when a player presses the button the bot will send a chat command "!50ksparks" to chat, triggering the effect in Firebot.
 
@@ -94,9 +98,10 @@ Seeing the "!50ksparks" command in chat every time a player presses a button can
 
 ### Whispering the Button Command
 Open the Edit Button Command Menu and set "Whisper Button Command" to On. <br>
-![](https://i.imgur.com/G4EMaH2.jpg)
+<img src="https://i.imgur.com/G4EMaH2.jpg" width="" height="40"> <br>
 
-_Settings->Customize Spark Buttons->Edit->Button Commands_
+_Settings->Customize Spark Buttons->Edit->Button Commands_ <br>
+<img src="https://i.imgur.com/T9BGHWB.jpg" width="28" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/nArqzGM.jpg" width="" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/WjBd2yt.jpg" width="" height="28"> <img src="https://i.imgur.com/Icrn6ST.jpg" width="28" height="28"> <img src="https://i.imgur.com/aDSOvIC.jpg" width="" height="28"> <br>
 
 This will tell the bot to whisper the command, but it needs to know who to whisper the command to in order to work. Type the name of the bot you are using with Firebot in space under "Target Chat Bot Name" and then hit enter or close the menu.
 
