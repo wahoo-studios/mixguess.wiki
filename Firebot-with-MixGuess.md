@@ -2,9 +2,6 @@
 
 By using the "Button Commands" feature in MixGuess you can hook any Firebot command to a MixGuess spark button. <br>
 
-_If needed, you can download Firebot_ [**here.**](https://crowbartools.com/tools/firebot/)
-We assume you already know how to use Firebot.
-
 ## Walkthrough
 In this example, we'll show you how to set up a button to **call a command when a user presses a MixGuess spark button**.
 
