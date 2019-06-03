@@ -3,6 +3,8 @@ Please ensure your Stream Deck software is up-to-date and then download the MixG
 
 Double-click 'com.mixguess.streamdeckplugin.streamDeckPlugin' and follow the prompts to install the plugin. Once completed, a "MixGuess" category will appear in the action list in your Stream Deck application.
 
+![](  https://i.imgur.com/urSa1iL.png)
+
 ## Stream Deck Actions
 
 ### Connect
@@ -18,10 +20,14 @@ Slot actions behave as the [pc hotkeys](https://github.com/wahoo-studios/mixgues
 
 Pick the slot for your action using the 'Slot' dropdown menu.
 
+![]( https://i.imgur.com/tfUYALy.png)
+
 ### Resolve Action
 Resolve actions act like [pc hotkeys](https://github.com/wahoo-studios/mixguess/wiki/Moderator-Hotkey-List#pc-hotkeys-)  for resolve actions.
 
 Pick the answer for the action using the 'Answer' dropdown menu.
+
+![](https://i.imgur.com/EavOAxt.png)
 
 ### Lock Slot
 The lock slot action will _toggle_ the lock state of the last slot that was activated using a slot action.
