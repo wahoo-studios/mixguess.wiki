@@ -71,5 +71,3 @@ Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Keywords) fo
 
 You can choose the **icon to use in a preset offer** by inserting the correct icon name. You can see the icon name by **hovering over** the icon with your mouse in the select icon menu.
 
-## Presets and Localization
-Each preset fills in offer values in a single language. If there’s a localized version of the presets you want, they will be in a specific preset file marked with that language, e.g. “fifa_offers_es” for Spanish.
