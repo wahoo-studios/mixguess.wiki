@@ -65,7 +65,7 @@ Use the same format as the preset files in the “offers” folder. Make sure th
 
 Click on this [link](https://github.com/wahoo-studios/mixguess/wiki/Keywords) for more information about keywords. <br>
 
-**Feature Coming Soon!** <br>
+
 <img src="https://i.imgur.com/MzXK2Jr.jpg" width="380"> 
 <br>
 
