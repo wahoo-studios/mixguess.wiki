@@ -41,6 +41,8 @@ You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixgue
 **[MixGuess Complete Guide (Moderated)](https://github.com/wahoo-studios/mixguess/wiki/MixGuess-Guide-(Moderated))**<br>
 
 **Moderators**
+* [Creating and Editing Offers](https://github.com/wahoo-studios/mixguess/wiki/Creating-and-Editing-Offers)
+* [Favorites](https://github.com/wahoo-studios/mixguess/wiki/Favorites-and-Recent-Offers)
 * [Moderator Settings](https://github.com/wahoo-studios/mixguess/wiki/Moderator-Settings)
 * Audio
 * [Show/Hide UI](https://github.com/wahoo-studios/mixguess/wiki/Show-Hide-UI)
@@ -50,7 +52,9 @@ You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixgue
 * [Chat Bot Settings](https://github.com/wahoo-studios/mixguess/wiki/Chat-Bot-Settings)
      * [Channel Currency](https://github.com/wahoo-studios/mixguess/wiki/Channel-Currency-Support)
 * [Customize Spark Buttons](https://github.com/wahoo-studios/mixguess/wiki/Customizable-MixGuess-Spark-Buttons)
+* [Using Presets](https://github.com/wahoo-studios/mixguess/wiki/Using-Presets)
 * [Developer Feedback](https://docs.google.com/forms/d/e/1FAIpQLSeKy1m7SHsivSwRVCU_jdTmxv4ZTZpA492LTjfgqmP7WNbICA/viewform)
+
 
 **Host Information**
 * [Setting Permissions](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions) <br>
@@ -65,7 +69,7 @@ You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixgue
 * [Mix It Up with MixGuess](https://github.com/wahoo-studios/mixguess/wiki/Mix-It-Up-with-MixGuess)
 * [Firebot with MixGuess](https://github.com/wahoo-studios/mixguess/wiki/Firebot-with-MixGuess)
 * [Change Log](https://github.com/wahoo-studios/mixguess/wiki/Change-Log)
-* [Hotkey List](https://github.com/wahoo-studios/mixguess/wiki/Moderator-Hotkey-List)
+
 
 
 
