@@ -74,13 +74,7 @@ Each new round resets player stars, so all players have a fair chance to compete
 
 ## Keywords
 
-A keyword used in an offer description will automatically be filled in when displayed to the player.  These are designed to give you more flexibility when editing offers, and let you use presets without having to edit them.
-
-**[streamer]** - the streamer’s mixer name (e.g. Will [streamer] win this match?)
-
-**[time]** - the time before this offer will be resolved (e.g. Will Bob get a kill in [time]?)
-
-You can also add your own keywords in _Settings -> Edit Keywords_ and then use those in your own descriptions. See [this page](https://github.com/wahoo-studios/mixguess/wiki/Keywords) for more on keywords.
+Use this link to learn more about [Keywords](https://github.com/wahoo-studios/mixguess/wiki/Keywords).
 
 
 ## Presets
