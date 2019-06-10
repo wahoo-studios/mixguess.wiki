@@ -36,13 +36,6 @@ If the streamer will be managing the guessing game, with no mod help, we recomme
 Click here for information about [Creating and Editing Offers](https://github.com/wahoo-studios/mixguess/wiki/Creating-and-Editing-Offers).
 
 
-## Editing Existing Offers
-
-Mouse over an offer and click on **Edit** to edit an offer after it’s been created.
-
-To let a timer continue as it is, leave the timer box empty.  To reset the timer to a new time, enter the new time in the timer box.  To explicitly remove a timer, enter 0 in the box.
-
-
 ## Resolving Offers
 
 Mouse over an offer and click on the **Call** button.
