@@ -71,12 +71,6 @@ All offers must be resolved before the round can end.
 
 Each new round resets player stars, so all players have a fair chance to compete for the next round win.
 
-# Advanced Offer Editing
-
-You can click on the ? icon near the top of the Edit Offer window to get a pop-out **reference sheet** for editing offers.  This is a quick guide to formatting characters, special keywords, and more.
-
-Note that an offer slot will retain your most recent edits.  You can make an offer, eventually resolve it, and then easily make the same offer in the same slot.  You may want to designate a slot for a repeating offer, like “Will Bob score in 2:00?” and simply re-offer it each time it ends or is resolved.
-
 
 ## Keywords
 
