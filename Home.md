@@ -65,6 +65,7 @@ You can **search** this wiki [**here**.](https://github.com/wahoo-studios/mixgue
 * [Mix It Up with MixGuess](https://github.com/wahoo-studios/mixguess/wiki/Mix-It-Up-with-MixGuess)
 * [Firebot with MixGuess](https://github.com/wahoo-studios/mixguess/wiki/Firebot-with-MixGuess)
 * [Change Log](https://github.com/wahoo-studios/mixguess/wiki/Change-Log)
+* [Hotkey List](https://github.com/wahoo-studios/mixguess/wiki/Moderator-Hotkey-List)
 
 
 
