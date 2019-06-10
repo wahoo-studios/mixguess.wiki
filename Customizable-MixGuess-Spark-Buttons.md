@@ -11,7 +11,7 @@
 <br>
 Note: The Edit Spark Buttons settings can only be accessed by a player with "Edit Settings" permissions. Learn more about permissions [here](https://github.com/wahoo-studios/mixguess/wiki/Setting-Permissions).
 
-## Spark Button Location (Feature Coming Soon!)<br>
+## Spark Button Location <br>
 You can choose to have the spark buttons appear in one of two locations. They can appear below the stream or appear in a modal dialog box that is accessed by clicking on the user icon in the top left. <br>
 
 <img src="https://i.imgur.com/mcSdjuV.jpg" width="625" height=" "> <br>
